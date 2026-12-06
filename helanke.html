@@ -7,7 +7,8 @@ body{font-family:"Plus Jakarta Sans",system-ui,sans-serif;background:var(--paper
 img{display:block;max-width:100%}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer;background:none;border:0;color:inherit}
 .wrap{max-width:1240px;margin:0 auto;padding:0 20px}
 h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:400;line-height:1.08;letter-spacing:-.01em;font-variant-numeric:lining-nums}
-h1 em,h2 em,h3 em{font-style:italic;color:var(--mocha)}
+h2 em,h3 em{font-style:italic;color:var(--mocha)}
+h1 em,h1 i{font-style:normal;color:inherit}
 .eyebrow{font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--mocha)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;padding:15px 28px;border-radius:999px;font-weight:600;font-size:15px;border:1.5px solid var(--ink);transition:background .15s,color .15s,border-color .15s;white-space:nowrap}
 .btn-p{background:var(--buy);border-color:var(--buy);color:#fff}.btn-p:hover{background:var(--buy-d);border-color:var(--buy-d)}
@@ -130,23 +131,36 @@ label.f input:focus,label.f textarea:focus{outline:0;border-color:var(--mocha);b
 .stage{border-radius:24px;overflow:hidden;background:var(--latte);aspect-ratio:4/5;box-shadow:var(--shadow);position:relative}
 .stage img{width:100%;height:100%;object-fit:cover}
 .stage .lbl{position:absolute;left:14px;bottom:14px;background:rgba(255,255,255,.92);border-radius:999px;padding:6px 12px;font-size:12.5px;font-weight:600}
-.thumbs{display:flex;gap:10px;margin-top:12px;overflow-x:auto;max-width:100%;padding-bottom:4px}
+.thumbs{display:flex;gap:10px;margin-top:12px;overflow-x:auto;max-width:100%;scrollbar-width:none;-ms-overflow-style:none;scroll-behavior:smooth}.thumbs::-webkit-scrollbar{display:none}
+.stage .nav{position:absolute;top:50%;transform:translateY(-50%);width:42px;height:42px;border-radius:50%;border:0;background:rgba(255,255,255,.92);box-shadow:0 2px 10px rgba(0,0,0,.12);display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--ink)}.stage .nav svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.stage .nav.prev{left:12px}.stage .nav.next{right:12px}.stage .nav:hover{background:#fff}.stage .nav[hidden]{display:none}
+.stage img{cursor:zoom-in}
+.lb{position:fixed;inset:0;z-index:200;background:#141110;display:none;align-items:center;justify-content:center;touch-action:pan-y}.lb.on{display:flex}
+.lb img{max-width:100%;max-height:100%;max-height:100dvh;object-fit:contain;user-select:none;-webkit-user-drag:none}
+.lb button{position:absolute;border:0;background:rgba(0,0,0,.5);color:#fff;border-radius:50%;width:46px;height:46px;display:flex;align-items:center;justify-content:center;cursor:pointer}.lb button:hover{background:rgba(0,0,0,.7)}
+.lb svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.lb .lx{top:14px;right:14px}.lb .lp{left:14px;top:50%;transform:translateY(-50%)}.lb .ln{right:14px;top:50%;transform:translateY(-50%)}.lb button[hidden]{display:none}
+.lb .lc{position:absolute;top:24px;left:0;right:0;text-align:center;color:#fff;font-size:14px;font-weight:600;pointer-events:none;text-shadow:0 1px 4px rgba(0,0,0,.6)}
+body.lb-open{overflow:hidden}
 .thumbs button{flex:0 0 68px;height:84px;border-radius:12px;overflow:hidden;border:2px solid transparent;background:var(--latte)}.thumbs button[aria-pressed=true]{border-color:var(--ink)}.thumbs img{width:100%;height:100%;object-fit:cover}
-.info h1{font-size:clamp(40px,5vw,62px);margin:10px 0 6px}
+.info h1{font-size:clamp(36px,4.7vw,62px);margin:10px 0 6px;white-space:nowrap}
+@media(max-width:900px){.info h1{font-size:clamp(26px,9.4vw,52px)}}
 .mini{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--muted);flex-wrap:wrap}.mini i{font-style:italic;font-family:Fraunces,serif;font-size:16px;color:var(--ink)}
 .price{font-size:28px;font-weight:700;margin:14px 0 2px}.price small{font-size:13px;color:var(--muted);font-weight:400}
 .intro{font-size:16.5px;color:#57504c;margin:12px 0 18px}
 .og{margin-top:16px}
 .og .sub{font-size:12.5px;color:var(--muted);margin-top:6px}
 .tiers{display:grid;gap:10px;margin-top:22px}
-.tier{position:relative;display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:12px;align-items:center;text-align:left;background:#fff;border:2px solid var(--line);border-radius:16px;padding:14px 16px;transition:border-color .15s,background .15s}
+.tier{position:relative;display:grid;grid-template-columns:22px minmax(0,1fr);gap:14px;align-items:center;text-align:left;background:#fff;border:2px solid var(--line);border-radius:16px;padding:14px 16px;transition:border-color .15s,background .15s}
 .tier .dot{width:20px;height:20px;border-radius:50%;border:2px solid #c3b6b0}
 .tier[aria-pressed=true]{border-color:var(--buy);background:var(--buy-l)}.tier[aria-pressed=true] .dot{border:6px solid var(--buy)}
 .tier b{display:block;font-weight:700;font-size:16px}.tier small{color:var(--muted);font-size:13px}
-.tier .pz{text-align:right;white-space:nowrap}.tier .pz s{display:block;color:#a39a95;font-size:13px}.tier .pz strong{font-size:19px;font-weight:700;color:var(--buy)}
-.tier .save{display:inline-block;margin-top:4px;background:var(--ink);color:#fff;border-radius:999px;padding:2px 9px;font-size:11.5px;letter-spacing:.04em}
-.tier .rib{position:absolute;top:-11px;right:14px;background:var(--buy);color:#fff;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:3px 10px;border-radius:999px}
+.tier .tc{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:12px;row-gap:3px;align-items:baseline}
+.tier .tc b{line-height:1.3}.tier .tc small{line-height:1.35}
+.tier .tc strong{font-size:19px;font-weight:700;color:var(--buy);text-align:right;white-space:nowrap;line-height:1.3}.tier .tc s{color:#a39a95;font-size:13px;text-align:right;white-space:nowrap}
+.tier .tf{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:4px}.tier .save{white-space:nowrap;color:var(--ok);font-weight:700;font-size:12.5px;letter-spacing:.04em}
+.tier .rib{white-space:nowrap;background:var(--buy);color:#fff;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:3px 10px;border-radius:999px}
 .tier .rib.alt{background:var(--ink)}
+@media(max-width:380px){.tier{padding:14px 12px;gap:10px}.tier .rib{font-size:10px;letter-spacing:.04em;padding:3px 8px}.tier .save{font-size:11.5px;letter-spacing:.02em}}
 .fixed{display:flex;gap:8px;flex-wrap:wrap}
 .buy{margin-top:20px}.buy .btn{width:100%;padding:18px 20px;font-size:16px}
 .perks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:16px}
@@ -194,7 +208,8 @@ label.f input:focus,label.f textarea:focus{outline:0;border-color:var(--mocha);b
 <div class="pdpwrap"><div class="wrap">
 <nav class="crumbs" aria-label="Putanja"><a href="index.html">Početna</a><span>/</span><a href="index.html#f-trud">Trudnoća</a><span>/</span>Helanke za trudnice</nav>
 <div class="pdp">
-<div class="gallery"><div class="stage"><img id="stageImg" src="img/p327-2.webp" alt="Helanke za trudnice"><span class="lbl" id="stageLbl"></span></div><div class="thumbs" id="thumbs"></div></div>
+<div class="gallery"><div class="stage"><img id="stageImg" src="img/p327-2.webp" alt="Helanke za trudnice"><span class="lbl" id="stageLbl"></span><button type="button" class="nav prev" id="galPrev" aria-label="Prethodna slika"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" class="nav next" id="galNext" aria-label="Sledeća slika"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div><div class="thumbs" id="thumbs"></div></div>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Fotografije helanki"><img id="lbImg" alt=""><span class="lc" id="lbCnt"></span><button type="button" class="lx" id="lbX" aria-label="Zatvori"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button><button type="button" class="lp" id="lbP" aria-label="Prethodna slika"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" class="ln" id="lbN" aria-label="Sledeća slika"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div>
 <div class="info"><span class="eyebrow">Bestseler · Made in Serbia</span>
 <h1>Helanke za <em>trudnice</em></h1>
 <div class="mini"><i>„Ne izlazim iz njih“</i><span>— iz poruke jedne mame</span></div>
@@ -382,7 +397,21 @@ function gal(){const t=TIERS[ti];if(t.pack)return [1,2,3,4,5,6,7,8].map(i=>['p23
 function stage(x,lbl){$('#stageImg').src='img/'+x[0]+'.webp';$('#stageImg').alt=x[1];$('#stageLbl').textContent=lbl}
 function drawGal(){const L=gal(),t=TIERS[ti];const lbl=t.pack?'Crna · siva · teget':(COLS[active].length?active:'Braon: fotografija uskoro');stage(L[0],lbl);
  $('#thumbs').innerHTML=L.map((x,i)=>`<button type="button" aria-pressed="${i===0}" aria-label="Slika ${i+1}"><img src="img/${x[0]}.webp" alt="" loading="lazy"></button>`).join('');
- $('#thumbs').querySelectorAll('button').forEach((b,i)=>b.onclick=()=>{stage(L[i],lbl);$('#thumbs').querySelectorAll('button').forEach(o=>o.setAttribute('aria-pressed',o===b))})}
+ GL=L;GLBL=lbl;gi=0;$('#galPrev').hidden=$('#galNext').hidden=L.length<2;
+ $('#thumbs').querySelectorAll('button').forEach((b,i)=>b.onclick=()=>goGal(i))}
+let GL=[],GLBL='',gi=0;
+function goGal(i){if(!GL.length)return;gi=(i+GL.length)%GL.length;stage(GL[gi],GLBL);const tb=$('#thumbs'),bs=tb.querySelectorAll('button');bs.forEach((o,k)=>o.setAttribute('aria-pressed',k===gi));const b=bs[gi];if(b){const l=b.offsetLeft-tb.offsetLeft;if(l<tb.scrollLeft)tb.scrollLeft=l;else if(l+b.offsetWidth>tb.scrollLeft+tb.clientWidth)tb.scrollLeft=l+b.offsetWidth-tb.clientWidth}}
+$('#galPrev').onclick=()=>goGal(gi-1);$('#galNext').onclick=()=>goGal(gi+1);
+const lb=$('#lb');const lbOn=()=>lb.classList.contains('on');
+function lbDraw(){const x=GL[gi];if(!x)return;$('#lbImg').src='img/'+x[0]+'.webp';$('#lbImg').alt=x[1];$('#lbCnt').textContent=GL.length>1?(gi+1)+' / '+GL.length:'';$('#lbP').hidden=$('#lbN').hidden=GL.length<2}
+function lbGo(d){goGal(gi+d);lbDraw()}
+function lbOpen(){lbDraw();lb.classList.add('on');document.body.classList.add('lb-open');$('#lbX').focus()}
+function lbClose(){lb.classList.remove('on');document.body.classList.remove('lb-open')}
+$('#stageImg').onclick=lbOpen;$('#lbX').onclick=lbClose;$('#lbP').onclick=()=>lbGo(-1);$('#lbN').onclick=()=>lbGo(1);
+lb.onclick=e=>{if(e.target===lb)lbClose()};
+document.addEventListener('keydown',e=>{if(!lbOn())return;if(e.key==='Escape')lbClose();else if(e.key==='ArrowLeft')lbGo(-1);else if(e.key==='ArrowRight')lbGo(1)});
+(()=>{let x0=null,y0=0;lb.addEventListener('touchstart',e=>{x0=e.touches[0].clientX;y0=e.touches[0].clientY},{passive:true});lb.addEventListener('touchend',e=>{if(x0===null)return;const dx=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;x0=null;if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(dy))lbGo(dx<0?1:-1);else if(dy>90&&Math.abs(dy)>Math.abs(dx))lbClose()},{passive:true})})();
+(()=>{const st=$('.stage');let x0=null,y0=0;st.addEventListener('touchstart',e=>{x0=e.touches[0].clientX;y0=e.touches[0].clientY},{passive:true});st.addEventListener('touchend',e=>{if(x0===null)return;const dx=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;x0=null;if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(dy))goGal(gi+(dx<0?1:-1))},{passive:true})})();
 function sw(c,on,attr){return `<button type="button" class="chip" ${attr} aria-pressed="${on}"><i style="--c:${SW[c]}"></i>${c}</button>`}
 function drawColors(){const t=TIERS[ti];let h='';
  if(t.pack)h=`<div class="og"><b>Boje u paketu</b><div class="fixed">${['Crna','Siva','Teget'].map(c=>`<span class="chip"><i style="--c:${SW[c]}"></i>${c}</span>`).join('')}</div></div>`;
@@ -392,7 +421,7 @@ $('#colors').onclick=e=>{const b=e.target.closest('[data-c]');if(!b)return;picks
 function drawSizes(){const t=TIERS[ti];if(t.pack&&size==='XXL')size='';
  $('#sizes').innerHTML=SIZES.map(s=>`<button type="button" class="chip" data-s="${s}" aria-pressed="${size===s}" ${t.pack&&s==='XXL'?'disabled title="3 PACK je u veličinama S do XL"':''}>${s}</button>`).join('');$('#szName').textContent=size||'izaberi'}
 $('#sizes').onclick=e=>{const b=e.target.closest('[data-s]');if(!b||b.disabled)return;size=b.dataset.s;draw()};
-function drawTiers(){$('#tiers').innerHTML=TIERS.map((t,i)=>{const save=t.full-t.price;return `<button type="button" class="tier" role="radio" aria-pressed="${i===ti}" aria-checked="${i===ti}" data-i="${i}">${t.rib?`<span class="rib${t.alt?' alt':''}">${t.rib}</span>`:''}<span class="dot"></span><span><b>${t.label}</b><small>${t.sub}</small>${save?`<br><span class="save">UŠTEDA ${fmt(save)}</span>`:''}</span><span class="pz">${save?`<s>${fmt(t.full)}</s>`:''}<strong>${fmt(t.price)}</strong></span></button>`}).join('');
+function drawTiers(){$('#tiers').innerHTML=TIERS.map((t,i)=>{const save=t.full-t.price;return `<button type="button" class="tier" role="radio" aria-pressed="${i===ti}" aria-checked="${i===ti}" data-i="${i}"><span class="dot"></span><span class="tc"><b>${t.label}</b>${save?`<s>${fmt(t.full)}</s>`:'<span></span>'}<small>${t.sub}</small><strong>${fmt(t.price)}</strong>${save||t.rib?`<span class="tf"><span class="save">${save?'UŠTEDA '+fmt(save):''}</span>${t.rib?`<span class="rib${t.alt?' alt':''}">${t.rib}</span>`:''}</span>`:''}</span></button>`}).join('');
  $('#tiers').querySelectorAll('.tier').forEach(b=>b.onclick=()=>{ti=+b.dataset.i;if(!TIERS[ti].pack)active=picks[0];draw()})}
 function draw(){const t=TIERS[ti];drawTiers();drawColors();drawSizes();drawGal();
  const per=Math.round(t.price/t.n);$('#price').innerHTML=fmt(t.price)+` <small>${t.n>1?'za '+t.n+' para · '+fmt(per)+' po paru':'po paru · uštedi uz paket'}</small>`;
