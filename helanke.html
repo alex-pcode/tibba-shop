@@ -26,6 +26,20 @@ nav.main{display:flex;gap:28px;font-size:14.5px;font-weight:500}nav.main a:hover
 .cartbtn svg{width:19px;height:19px;stroke:var(--ink);fill:none;stroke-width:1.6}
 #cnt{background:var(--buy);color:#fff;font-size:12px;min-width:20px;height:20px;border-radius:10px;display:grid;place-items:center;padding:0 5px}#cnt:empty{display:none}
 @media(max-width:860px){nav.main{display:none}.logo img{width:50px;height:50px}}
+/* phones/tablets: compact header, hamburger menu, smaller cart button */
+.burger{display:none;width:40px;height:40px;margin-left:-8px;border:0;border-radius:50%;background:none;align-items:center;justify-content:center;color:var(--ink);cursor:pointer}
+.burger svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}.burger .x{display:none}
+@media(max-width:860px){
+header.site .wrap{height:56px;gap:8px}
+.burger{display:flex}
+header.site .wrap{position:relative}header.site .logo{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%)}header.site .logo img{width:40px;height:40px}.cartbtn{margin-left:auto}
+.cartbtn{padding:6px 12px;font-size:13px;gap:6px;border-width:1.2px}.cartbtn svg{width:16px;height:16px}
+#cnt{font-size:11px;min-width:17px;height:17px}
+nav.main{position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:var(--paper);border-bottom:1px solid var(--line);box-shadow:0 18px 30px -20px rgba(60,40,30,.35);padding:6px 0 10px;font-size:16px}
+nav.main a{padding:13px 20px;border-top:1px solid var(--line)}nav.main a:first-child{border-top:0}
+header.site.menu{background:var(--paper)!important;border-bottom-color:var(--line)!important}
+header.site.menu nav.main{display:flex}header.site.menu .burger .o{display:none}header.site.menu .burger .x{display:block}
+}
 @media(max-width:600px){.announce{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:12.5px;padding:8px 12px}.ann-l{display:none}.ann-s{display:inline}}
 section.block{padding:90px 0}
 .sec-head h2{font-size:clamp(34px,4.8vw,56px);margin-top:10px}.sec-head p{color:var(--muted);max-width:620px;margin-top:12px}
@@ -145,7 +159,8 @@ body.lb-open{overflow:hidden}
 .info h1{font-size:clamp(36px,4.7vw,62px);margin:10px 0 6px;white-space:nowrap}
 @media(max-width:900px){.info h1{font-size:clamp(26px,9.4vw,52px)}}
 .mini{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--muted);flex-wrap:wrap}.mini i{font-style:italic;font-family:Fraunces,serif;font-size:16px;color:var(--ink)}
-.price{font-size:28px;font-weight:700;margin:14px 0 2px}.price small{font-size:13px;color:var(--muted);font-weight:400}
+.price{font-size:28px;font-weight:700;margin:14px 0 2px;white-space:nowrap}.price small{font-size:13px;color:var(--muted);font-weight:400}
+@media(max-width:600px){.price{font-size:clamp(22px,6.8vw,28px)}.price small{font-size:clamp(11px,3.4vw,13px)}}
 .intro{font-size:16.5px;color:#57504c;margin:12px 0 18px}
 .og{margin-top:16px}
 .og .sub{font-size:12.5px;color:var(--muted);margin-top:6px}
@@ -162,6 +177,10 @@ body.lb-open{overflow:hidden}
 .tier .rib.alt{background:var(--ink)}
 @media(max-width:380px){.tier{padding:14px 12px;gap:10px}.tier .rib{font-size:10px;letter-spacing:.04em;padding:3px 8px}.tier .save{font-size:11.5px;letter-spacing:.02em}}
 .fixed{display:flex;gap:8px;flex-wrap:wrap}
+.swatches{display:flex;flex-wrap:wrap;gap:14px;padding:6px}
+.swb{width:36px;height:36px;border-radius:50%;border:0;padding:0;background:var(--c);box-shadow:inset 0 0 0 1px rgba(0,0,0,.14);cursor:pointer;outline:2px solid transparent;outline-offset:3px;transition:outline-color .15s}
+.swb:hover{outline-color:var(--latte-d)}.swb[aria-pressed=true]{outline-color:var(--ink)}
+span.swb{cursor:default}
 .buy{margin-top:20px}.buy .btn{width:100%;padding:18px 20px;font-size:16px}
 .perks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:16px}
 .perk{background:#fff;border:1px solid var(--line);border-radius:12px;padding:11px 8px;font-size:12.5px;text-align:center;font-weight:600}
@@ -200,8 +219,9 @@ body.lb-open{overflow:hidden}
 </style></head><body>
 <div class="announce"><span class="ann-l">Besplatna dostava za porudžbine preko 10.000 RSD · GLS kurirska služba, plaćanje pouzećem · Made in Serbia</span><span class="ann-s">Besplatna dostava preko 10.000 RSD · Pouzećem</span></div>
 <header class="site"><div class="wrap">
+<button class="burger" id="burger" type="button" aria-label="Meni" aria-expanded="false" aria-controls="mainNav"><svg class="o" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
 <a class="logo" href="index.html" aria-label="Tibba početna"><img src="img/logo.png" alt="Tibba"></a>
-<nav class="main" aria-label="Glavna navigacija"><a href="index.html#prodavnica">Prodavnica</a><a href="helanke.html" class="on">Helanke</a><a href="index.html#f-doj">Dojenje</a><a href="index.html#utisci">Utisci</a><a href="index.html#shop">Shop u Beogradu</a><a href="index.html#pitanja">Pitanja</a></nav>
+<nav class="main" id="mainNav" aria-label="Glavna navigacija"><a href="index.html#prodavnica">Prodavnica</a><a href="helanke.html" class="on">Helanke</a><a href="index.html#f-doj">Dojenje</a><a href="index.html#utisci">Utisci</a><a href="index.html#shop">Shop u Beogradu</a><a href="index.html#pitanja">Pitanja</a></nav>
 <button class="cartbtn" id="openCart" aria-label="Korpa"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>Korpa<span id="cnt"></span></button>
 </div></header>
 <main>
@@ -412,10 +432,10 @@ lb.onclick=e=>{if(e.target===lb)lbClose()};
 document.addEventListener('keydown',e=>{if(!lbOn())return;if(e.key==='Escape')lbClose();else if(e.key==='ArrowLeft')lbGo(-1);else if(e.key==='ArrowRight')lbGo(1)});
 (()=>{let x0=null,y0=0;lb.addEventListener('touchstart',e=>{x0=e.touches[0].clientX;y0=e.touches[0].clientY},{passive:true});lb.addEventListener('touchend',e=>{if(x0===null)return;const dx=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;x0=null;if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(dy))lbGo(dx<0?1:-1);else if(dy>90&&Math.abs(dy)>Math.abs(dx))lbClose()},{passive:true})})();
 (()=>{const st=$('.stage');let x0=null,y0=0;st.addEventListener('touchstart',e=>{x0=e.touches[0].clientX;y0=e.touches[0].clientY},{passive:true});st.addEventListener('touchend',e=>{if(x0===null)return;const dx=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;x0=null;if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(dy))goGal(gi+(dx<0?1:-1))},{passive:true})})();
-function sw(c,on,attr){return `<button type="button" class="chip" ${attr} aria-pressed="${on}"><i style="--c:${SW[c]}"></i>${c}</button>`}
+function sw(c,on,attr){return `<button type="button" class="swb" ${attr} aria-pressed="${on}" aria-label="${c}" title="${c}" style="--c:${SW[c]}"></button>`}
 function drawColors(){const t=TIERS[ti];let h='';
- if(t.pack)h=`<div class="og"><b>Boje u paketu</b><div class="fixed">${['Crna','Siva','Teget'].map(c=>`<span class="chip"><i style="--c:${SW[c]}"></i>${c}</span>`).join('')}</div></div>`;
- else for(let k=0;k<t.n;k++)h+=`<div class="og"><b>${t.n>1?(k+1)+'. par':'Boja'}: <span style="font-weight:400;color:var(--muted)">${picks[k]}</span></b><div class="chips">${Object.keys(COLS).map(c=>sw(c,picks[k]===c,`data-k="${k}" data-c="${c}"`)).join('')}</div></div>`;
+ if(t.pack)h=`<div class="og"><b>Boje u paketu: <span>Crna · Siva · Teget</span></b><div class="swatches">${['Crna','Siva','Teget'].map(c=>`<span class="swb" title="${c}" style="--c:${SW[c]}"></span>`).join('')}</div></div>`;
+ else for(let k=0;k<t.n;k++)h+=`<div class="og"><b>${t.n>1?(k+1)+'. par':'Boja'}: <span style="font-weight:700;color:var(--ink)">${picks[k]}</span></b><div class="swatches" role="radiogroup" aria-label="Boja">${Object.keys(COLS).map(c=>sw(c,picks[k]===c,`data-k="${k}" data-c="${c}"`)).join('')}</div></div>`;
  $('#colors').innerHTML=h}
 $('#colors').onclick=e=>{const b=e.target.closest('[data-c]');if(!b)return;picks[+b.dataset.k]=b.dataset.c;active=b.dataset.c;draw()};
 function drawSizes(){const t=TIERS[ti];if(t.pack&&size==='XXL')size='';
@@ -436,4 +456,5 @@ $('#atc').onclick=addLeg;$('#stkB').onclick=addLeg;
 new IntersectionObserver(([e])=>$('#stk').classList.toggle('show',!e.isIntersecting&&e.boundingClientRect.top<0)).observe($('#atc'));
 $('#xs').innerHTML=[35180,26422,9534,30852].map(id=>{const p=PRODUCTS[id];return `<article class="pc"><a class="pim" href="#" data-qv="${id}"><img src="${img1(p)}" alt="${esc(p.n)}" loading="lazy"></a><h3>${esc(p.n)}</h3><div class="row"><b>${fmt(p.p)}</b><button class="addb" data-qv="${id}" type="button">Dodaj</button></div></article>`}).join('');
 draw();
-</script></body></html>
+</script><script>(()=>{const h=document.querySelector('header.site'),b=document.getElementById('burger');const set=o=>{h.classList.toggle('menu',o);b.setAttribute('aria-expanded',o)};b.onclick=()=>set(!h.classList.contains('menu'));document.querySelectorAll('nav.main a').forEach(a=>a.addEventListener('click',()=>set(false)));document.addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});document.addEventListener('click',e=>{if(!h.contains(e.target))set(false)})})()</script>
+</body></html>
