@@ -1,0 +1,725 @@
+<!doctype html>
+<html lang="sr-Latn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow">
+<title>Tibba — odeća za trudnice i dojilje, Made in Serbia</title>
+<meta name="description" content="Helanke, haljine, majice i donji veš za trudnoću, dojenje i sve dane posle. Šijemo u Srbiji. Dostava GLS, besplatna preko 10.000 RSD.">
+<meta name="theme-color" content="#171918"><link rel="icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Sansita:wght@400;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/v2/hero-poster.webp">
+<style>
+:root{
+--mint:#b5d8cb;--mint-l:#e4f1ec;--mint-d:#8fbfae;--ink:#171918;--paper:#fff;--stone:#eff1ee;--line:#d7dcd8;--mut:#5a615d;
+--buy:#7d1c3a;--buy-d:#5f122a;--ok:#1f6b4f;
+--disp:"Sansita","Trebuchet MS",sans-serif;--pad:clamp(20px,4vw,64px);--hh:72px;--ease:cubic-bezier(.2,.8,.2,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:71px}
+body{font-family:"Instrument Sans",system-ui,sans-serif;background:var(--paper);color:var(--ink);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:clip}
+main{overflow-x:clip}
+img,video,svg{display:block;max-width:100%}a{color:inherit}button,select,input,textarea{font:inherit;color:inherit}button{cursor:pointer;background:none;border:0}
+ul{list-style:none}[hidden]{display:none!important}
+h1,h2,h3{font-family:var(--disp);font-weight:700;line-height:.98;letter-spacing:-.018em;text-wrap:balance}
+h2{font-size:clamp(36px,5.4vw,84px)}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.on-dark :focus-visible{outline-color:#fff}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.pad{padding-inline:var(--pad)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6em;min-height:54px;padding:12px 28px;border-radius:999px;font-weight:600;font-size:17px;line-height:1.2;text-decoration:none;text-align:center;background:var(--ink);color:#fff;transition:background .2s,color .2s,transform .2s var(--ease)}
+.btn:hover{background:#3a3f3c}.btn:active{transform:scale(.98)}
+.btn.buy{background:var(--buy)}.btn.buy:hover{background:var(--buy-d)}
+.btn.line{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}.btn.line:hover{background:var(--ink);color:#fff;box-shadow:none}
+.btn.w{width:100%}
+.lnk{font-weight:600;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px;text-decoration-color:var(--mint-d);transition:text-decoration-color .2s}.lnk:hover{text-decoration-color:currentColor}
+s{color:var(--mut);font-weight:400}
+/* the snap: the round metal button on every Tibba garment, used as the add button */
+.snap{flex:0 0 auto;width:46px;height:46px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 0 0 1px rgba(23,25,24,.16),inset 0 0 0 4px #fff,inset 0 0 0 5px rgba(23,25,24,.2);transition:background .2s,color .2s,transform .25s var(--ease),box-shadow .2s}
+.snap svg{width:18px;height:18px;stroke:currentColor;stroke-width:2.4;fill:none;stroke-linecap:round}
+.snap:hover,.pick:hover .snap{background:var(--buy);color:#fff;box-shadow:0 0 0 1px var(--buy),inset 0 0 0 4px var(--buy),inset 0 0 0 5px rgba(255,255,255,.45)}
+.snap:active{transform:scale(.88)}
+
+/* announcement + header */
+.ann{background:var(--ink);color:#fff;text-align:center;font-size:14px;padding:7px 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+header.site{position:sticky;top:0;z-index:40;height:var(--hh);transition:background .3s,box-shadow .3s}
+header.site.solid{background:#fff;box-shadow:0 1px 0 var(--line)}
+.hb{height:100%;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:20px}
+.hb nav{display:flex;gap:clamp(16px,2vw,32px);font-weight:600;font-size:16px}
+.hb nav a{text-decoration:none;padding:10px 0;background:linear-gradient(currentColor,currentColor) 0 78%/0 2px no-repeat;transition:background-size .3s var(--ease)}.hb nav a:hover{background-size:100% 2px}
+.hr{display:flex;justify-content:flex-end;align-items:center;gap:clamp(12px,1.6vw,26px);font-weight:600;font-size:16px}
+.sign{position:relative;width:104px;height:var(--hh);transform-origin:50% -8px}
+.sign svg{position:absolute;left:0;top:-4px;width:104px;height:104px;transition:width .35s var(--ease),height .35s var(--ease),left .35s var(--ease),top .35s var(--ease)}
+.solid .sign svg{width:62px;height:62px;left:21px;top:5px}
+.sign:hover{animation:sway 1.6s ease-in-out}
+@keyframes sway{0%,100%{rotate:0deg}20%{rotate:7deg}45%{rotate:-5deg}70%{rotate:2.5deg}}
+.ib{display:flex;align-items:center;gap:8px;min-height:44px;font-weight:600;white-space:nowrap}
+.ib svg{width:21px;height:21px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.cartb{background:var(--ink);color:#fff;border-radius:999px;padding:0 18px;transition:background .2s}.cartb:hover{background:#3a3f3c}
+.cnt{min-width:22px;height:22px;border-radius:11px;background:var(--mint);color:var(--ink);font-size:13px;display:grid;place-items:center;padding:0 6px}.cnt:empty{display:none}
+.cnt.pop{animation:pop .45s var(--ease)}@keyframes pop{40%{transform:scale(1.5)}}
+.burger{display:none}
+
+/* hero */
+.hero{position:relative;background:var(--mint);margin-top:calc(var(--hh)*-1);height:calc(100svh - var(--ann,35px));min-height:640px;max-height:1080px;z-index:2}
+.hero .tx{position:relative;z-index:3;height:100%;display:flex;flex-direction:column;justify-content:center;padding-top:calc(var(--hh) + 10px);padding-bottom:104px;max-width:53vw}
+h1{font-size:clamp(52px,6.5vw,118px);line-height:.93}
+.hero .lead{font-size:clamp(17px,1.35vw,21px);max-width:31em;margin-top:26px}
+.hero .cta{display:flex;align-items:center;gap:28px;margin-top:32px;flex-wrap:wrap}
+.trust{position:absolute;z-index:3;left:var(--pad);bottom:34px;display:flex;gap:clamp(20px,2.6vw,44px)}
+.trust li{display:flex;align-items:baseline;gap:9px;font-size:15px;line-height:1.25}.trust b{font-family:var(--disp);font-size:26px;letter-spacing:-.01em}
+.hv{position:absolute;z-index:2;right:-3vw;top:calc(var(--hh)*.94);width:min(50vw,100svh);bottom:-7vh}
+.hv .clip{position:absolute;inset:0;clip-path:url(#cpHero);background:var(--mint-d)}
+.hv video{width:100%;height:100%;object-fit:cover;object-position:46% 50%}
+.hole{position:absolute;z-index:4;left:44%;bottom:13%;width:52px;height:52px;border-radius:50%;background:#fff;display:grid;place-items:center;transition:transform .25s var(--ease)}.hole:hover{transform:scale(1.1)}
+.hole svg{width:16px;height:16px;fill:var(--ink)}.hole .pl{display:none}.hole.off .pl{display:block}.hole.off .pa{display:none}
+.tag{position:absolute;z-index:5;left:-1.5%;top:min(50%,calc(100% - 25vh - 250px));width:188px;transform-origin:94px 0;text-align:center;color:#fff;will-change:transform}
+.tag .str{display:block;width:2px;height:92px;background:var(--ink);margin:0 auto -14px}
+.tag .body{position:relative;display:grid;place-items:center;align-content:center;width:188px;height:188px;padding:18px 24px 0}
+.tag .body>svg{fill:var(--ink);position:absolute;inset:0;width:100%;height:100%}
+.tag .body>*:not(svg){position:relative}
+.tag b{font-family:var(--disp);font-size:22px;line-height:1.05}.tag span{font-size:15px;margin-top:6px}.tag i{font-style:normal;font-size:14px;margin-top:8px;text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--mint)}
+.hcard{display:none}
+
+/* stage */
+.stage{padding-block:clamp(110px,15vh,170px) clamp(70px,9vw,130px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,3.4vw,64px);align-items:center}
+.stage h2{font-size:clamp(34px,3.6vw,56px)}
+.tabs{display:grid;justify-items:start;gap:2px;margin-top:34px}
+.tabs button{font-family:var(--disp);font-weight:700;font-size:clamp(34px,4.3vw,70px);line-height:1.12;letter-spacing:-.02em;color:#8c9591;transition:color .25s,translate .4s var(--ease);text-align:left}
+.tabs button:hover{color:var(--ink)}.tabs button[aria-selected=true]{color:var(--ink);translate:14px 0}
+.stage .say{margin-top:26px;font-size:19px;max-width:19em;min-height:3.1em}
+.sp{position:relative;aspect-ratio:1/1.06}
+.sp .clip{position:absolute;inset:0;clip-path:url(#cpStage);background:var(--mint)}
+.sp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;scale:1.07;transition:opacity .55s,scale 1.1s var(--ease)}.sp img.on{opacity:1;scale:1}
+.pick{display:grid;grid-template-columns:74px minmax(0,1fr) auto;gap:16px;align-items:center;width:100%;text-align:left;padding:12px 0;border-bottom:1px solid var(--line)}
+.pick img{width:74px;height:94px;object-fit:cover;background:var(--stone)}
+.pick b{display:block;line-height:1.25}.pick small{display:block;font-size:15px;color:var(--mut);line-height:1.35}.pick em{display:block;font-style:normal;font-weight:600;margin-top:4px}
+.stage .all{margin-top:22px;display:inline-block}
+
+/* leggings */
+.leg{--f:#a9acab;position:relative;background:var(--f);transition:background .6s;display:grid;grid-template-columns:minmax(0,1fr) minmax(400px,470px);overflow:clip;min-height:clamp(760px,calc(100svh - 71px),980px)}
+.lf{position:relative;min-height:640px;container-type:inline-size}
+.word{position:absolute;left:0;right:0;top:3%;text-align:center;font-family:var(--disp);font-weight:700;font-size:28cqw;line-height:.9;letter-spacing:-.045em;color:#fff;opacity:.62;white-space:nowrap;user-select:none}
+.fig{position:absolute;left:0;right:0;bottom:3%;height:86%;display:flex;justify-content:center}
+.fig img{position:absolute;bottom:0;height:100%;width:auto;max-width:none;opacity:0;translate:46px 0;transition:opacity .35s,translate .65s var(--ease)}.fig img.on{opacity:1;translate:0 0}
+.call{position:absolute;display:flex;align-items:center;gap:12px;font-weight:600;font-size:16px;line-height:1.25;width:236px;text-wrap:balance}
+.call::before{content:"";flex:0 0 58px;height:2px;background:var(--ink)}
+.call.r{left:calc(50% + 62px)}.call.l{right:calc(50% + 122px);flex-direction:row-reverse;text-align:right}
+.reel{position:absolute;left:var(--pad);bottom:36px;width:150px;text-align:left;font-size:15px;line-height:1.3;font-weight:600}
+.reel video{width:100%;aspect-ratio:9/16;object-fit:cover;margin-bottom:9px;background:#fff}
+.reel span{text-decoration:underline;text-underline-offset:4px}
+.lp{background:#fff;margin:20px 28px 20px 0;padding:clamp(20px,2vw,32px);display:flex;flex-direction:column;gap:16px;align-self:center}
+.lp h2{font-size:clamp(33px,2.9vw,44px)}.lp .sub{color:var(--mut);font-size:16px;margin-top:10px}
+.facts{display:none}
+.tiers{display:grid;gap:8px}
+.tier{display:grid;grid-template-columns:22px minmax(0,1fr) auto;column-gap:12px;align-items:baseline;text-align:left;padding:13px 14px;box-shadow:inset 0 0 0 1px var(--line);transition:box-shadow .2s,background .2s;line-height:1.35}
+.tier:hover{box-shadow:inset 0 0 0 1px var(--ink)}.tier[aria-checked=true]{box-shadow:inset 0 0 0 2px var(--ink);background:var(--mint-l)}
+.tier .d{width:18px;height:18px;border-radius:50%;box-shadow:inset 0 0 0 2px var(--ink);align-self:center;grid-row:span 1}.tier[aria-checked=true] .d{box-shadow:inset 0 0 0 5.5px var(--ink)}
+.tier b{font-size:18px}.tier small{grid-column:2;font-size:14.5px;color:var(--mut)}.tier strong{font-size:18px;text-align:right;white-space:nowrap}.tier s{text-align:right;font-size:15px}
+.tier .sv{grid-column:2;color:var(--ok);font-weight:600;font-size:14.5px}.tier .rb{font-size:14px;font-weight:600;text-align:right}
+.og .h{display:flex;justify-content:space-between;gap:10px;font-size:16px;margin-bottom:10px}.og .h b{font-weight:600}
+.sws{display:flex;flex-wrap:wrap;gap:12px}
+.sw{width:38px;height:38px;border-radius:50%;background:var(--c);box-shadow:inset 0 0 0 1px rgba(0,0,0,.2);outline-offset:5px;transition:box-shadow .2s}
+.sw[aria-pressed=true]{box-shadow:inset 0 0 0 1px rgba(0,0,0,.2),0 0 0 3px #fff,0 0 0 5px var(--ink)}
+.slots{display:flex;gap:8px;margin-bottom:12px}.slots button{flex:1 1 auto;white-space:nowrap;padding:8px 6px;font-size:15px;text-align:left;border-bottom:2px solid var(--line);display:flex;gap:8px;align-items:center}.slots button[aria-pressed=true]{border-color:var(--ink);font-weight:600}
+.slots i{flex:none;width:14px;height:14px;border-radius:50%;background:var(--c);box-shadow:inset 0 0 0 1px rgba(0,0,0,.2)}
+.szs{display:flex;flex-wrap:wrap;gap:8px}
+.sz{min-width:50px;min-height:44px;padding:8px 14px;border-radius:999px;font-weight:600;font-size:16px;box-shadow:inset 0 0 0 1px #aab2ad;transition:background .15s,color .15s,box-shadow .15s}
+.sz:hover{box-shadow:inset 0 0 0 2px var(--ink)}.sz[aria-pressed=true]{background:var(--ink);color:#fff;box-shadow:none}.sz[disabled]{opacity:.35;cursor:not-allowed;text-decoration:line-through}
+.need{animation:need .5s}@keyframes need{20%,60%{translate:-6px 0}40%,80%{translate:6px 0}}
+.fine{font-size:15px;color:var(--mut)}
+
+/* customer clips */
+.ugc{padding-block:clamp(56px,7vw,100px)}
+.uh{display:flex;justify-content:space-between;align-items:flex-end;gap:24px}.uh p{margin-top:12px;color:var(--mut)}
+.mq{margin-top:34px;overflow:hidden}
+.mqt{display:flex;gap:12px;width:max-content;animation:mq 75s linear infinite}
+.mq:hover .mqt,.mq:focus-within .mqt,.mq.stop .mqt{animation-play-state:paused}
+@keyframes mq{to{transform:translateX(calc(-50% - 6px))}}
+.uc{position:relative;flex:0 0 clamp(178px,18vw,280px);aspect-ratio:9/16;background:var(--stone);color:#fff;text-decoration:none;overflow:hidden;text-align:left;display:block}
+.uc video{width:100%;height:100%;object-fit:cover}
+.uc .lb{position:absolute;inset:auto 0 0;padding:70px 16px 16px;background:linear-gradient(transparent,rgba(10,12,11,.82))}
+.uc b{display:block;font-family:var(--disp);font-size:26px;line-height:1.1}.uc span{font-size:15px}
+button.uc span{text-decoration:underline;text-underline-offset:4px}
+
+/* shop */
+.shop{padding-block:clamp(48px,6vw,90px) clamp(60px,8vw,120px);background:var(--stone)}
+.sh{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.search{position:relative;flex:0 1 380px}
+.search input{width:100%;height:54px;border:0;border-bottom:2px solid var(--ink);background:none;padding:0 44px 0 36px;font-size:18px;border-radius:0}.search input::placeholder{color:var(--mut)}.search input:focus{outline:0;background:#fff}
+.search input::-webkit-search-cancel-button{display:none}
+.search svg{position:absolute;left:4px;top:16px;width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round}
+.search button{position:absolute;right:0;top:5px;width:44px;height:44px;font-size:24px}
+.bar{position:sticky;top:var(--hh);z-index:20;background:var(--stone);margin-top:22px;padding-block:12px;display:flex;align-items:center;gap:20px}
+.bar .stg,.bar .typ{display:flex;gap:4px}.bar .typ{overflow-x:auto;scrollbar-width:none;flex:1;border-left:1px solid #b9c1bc;padding-left:16px}
+.bar button{white-space:nowrap;padding:9px 13px;border-radius:999px;font-size:16px;font-weight:500;transition:background .15s}.bar button:hover{background:#dde2de}
+.bar .stg button{font-weight:600}.bar button[aria-pressed=true]{background:var(--ink);color:#fff}
+.sel{position:relative}.sel select{appearance:none;height:44px;padding:0 38px 0 16px;border-radius:999px;border:0;background:#fff;font-weight:600;font-size:16px;width:100%;text-overflow:ellipsis;cursor:pointer}
+.sel::after{content:"";position:absolute;right:17px;top:16px;width:8px;height:8px;border:solid var(--ink);border-width:0 2px 2px 0;rotate:45deg;pointer-events:none}
+.sel.on select{background:var(--ink);color:#fff}.sel.on::after{border-color:#fff}
+.sel.m{display:none}
+.res{display:flex;gap:16px;align-items:baseline;margin:10px 0 18px;font-size:16px;color:var(--mut)}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:34px 12px;grid-auto-flow:dense}
+.pc{display:flex;flex-direction:column;min-width:0;position:relative}
+.pi{position:relative;aspect-ratio:3/4;overflow:hidden;background:#dfe3e0;display:block;width:100%}
+.pi img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .4s}
+.pi .h{opacity:0}
+.pc .snap{position:absolute;right:12px;bottom:12px;z-index:2}
+.pw{position:relative}
+.bd{position:absolute;left:12px;top:12px;z-index:1;background:#fff;padding:3px 10px;font-size:14px;font-weight:600;pointer-events:none}
+.qs{position:absolute;z-index:2;left:12px;right:68px;bottom:12px;display:flex;flex-wrap:wrap;gap:5px;opacity:0;translate:0 8px;transition:opacity .2s,translate .3s var(--ease);pointer-events:none}
+.qs button{height:36px;min-width:36px;padding:0 10px;border-radius:18px;background:#fff;font-weight:600;font-size:14.5px}.qs button:hover{background:var(--buy);color:#fff}
+@media(hover:hover){.pw:hover .h{opacity:1}.pw:hover .qs,.pw:focus-within .qs{opacity:1;translate:0 0;pointer-events:auto}}
+@media(hover:none){.qs{display:none}}
+.pm{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;padding-top:12px;text-align:left;line-height:1.3}
+.pm b{font-weight:600}.pm small{grid-column:1/-1;color:var(--mut);font-size:15px}.pm .p{font-weight:600;white-space:nowrap}.pm .p s{font-size:14px;margin-right:6px}
+.dots{display:flex;gap:5px;margin-top:8px}.dots i{width:14px;height:14px;border-radius:50%;background:var(--c);box-shadow:inset 0 0 0 1px rgba(0,0,0,.2)}
+.pc.big{grid-column:span 2;grid-row:span 2}.pc.big .pw,.pc.big .pi{flex:1;height:100%}.pc.big .pw{display:flex}.pc.big .pi{aspect-ratio:auto}.pc.big.rt{grid-column:3/span 2}
+.pc.big .pm b{font-family:var(--disp);font-size:28px;font-weight:700;line-height:1.1}.pc.big .pm .p{font-size:18px}
+.more{text-align:center;margin-top:44px}
+.none{grid-column:1/-1;padding:50px 0;text-align:center}.none b{font-family:var(--disp);font-size:30px;display:block;margin-bottom:8px}
+
+/* after */
+.after{background:var(--ink);color:#fff;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr) minmax(0,.62fr);min-height:min(96vh,900px)}
+.after .im{position:relative;min-height:460px}.after .im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.after .t{padding:clamp(40px,5vw,90px) clamp(24px,4vw,68px);display:flex;flex-direction:column;justify-content:center;gap:24px}
+.after p{font-size:18px;max-width:32em;color:#d9dedb}
+.after .btn{background:#fff;color:var(--ink)}.after .btn:hover{background:var(--mint)}
+.after .pick{border-color:#3b403d}.after .pick small{color:#b4bbb7}.after .snap{color:var(--ink)}.after .pick:hover .snap{color:#fff}
+
+/* jeans */
+.jeans{padding-block:clamp(60px,8vw,130px);display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:12px;align-items:end}
+.jeans .a{grid-column:1/6;grid-row:1/3}.jeans .a img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.jeans .t{grid-column:6/13;padding-left:clamp(20px,4vw,70px);align-self:start}
+.jeans h2{font-size:clamp(44px,7.4vw,124px);line-height:.9}
+.jeans .t p{font-size:19px;max-width:31em;margin-top:24px}
+.jeans .b{grid-column:6/9;padding-left:clamp(20px,4vw,70px);margin-right:calc(clamp(20px,4vw,70px)*-1)}.jeans .c{grid-column:9/13;padding-left:clamp(44px,6vw,100px)}
+.jeans .b img{width:100%;aspect-ratio:3/4;object-fit:cover}.jeans .c .n{font-family:var(--disp);font-weight:700;font-size:clamp(28px,2.5vw,40px);line-height:1.05;margin-bottom:22px}
+
+/* reviews */
+.rev{background:var(--mint);padding-block:clamp(60px,8vw,130px)}
+.rev h2{font-size:clamp(50px,11.4vw,210px);line-height:.86;letter-spacing:-.035em}
+.rev .who{margin-top:clamp(22px,3vw,48px);font-size:17px}
+.rg{columns:3;column-gap:clamp(24px,4vw,64px);margin-top:clamp(40px,5vw,80px)}
+.rg figure{break-inside:avoid;border-top:2px solid var(--ink);padding:18px 0 40px}
+.rg blockquote{font-family:var(--disp);font-weight:400;font-size:clamp(21px,1.75vw,28px);line-height:1.25;overflow-wrap:break-word}
+.rg .xl blockquote{font-weight:700;font-size:clamp(26px,2.5vw,40px);line-height:1.1}
+.rg figcaption{margin-top:14px;font-size:16px}.rg figcaption b{font-weight:600}
+
+/* gifts */
+.gift{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);--blue:#26399b}
+.gift .im{position:relative;min-height:560px;background:#a3231b}.gift .im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.gift .t{padding:clamp(44px,5.5vw,96px) var(--pad);color:var(--blue);display:flex;flex-direction:column;justify-content:center}
+.gift .art{width:min(260px,52%);aspect-ratio:833/1099;background:currentColor;-webkit-mask:url(img/v2/crtezi.webp) center/contain no-repeat;mask:url(img/v2/crtezi.webp) center/contain no-repeat;flex:0 0 auto}
+.gift .top{display:flex;gap:clamp(20px,3vw,48px);align-items:center;margin-bottom:26px}.gift h2{font-size:clamp(36px,4.3vw,72px)}
+.gift .top p{margin-top:16px;color:var(--ink);font-size:16px}
+.gift .pick{color:var(--ink)}
+
+/* store */
+.store{background:var(--mint-l);display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr) minmax(0,1fr);min-height:760px}
+.store>.v{position:relative;min-height:520px;background:var(--mint-d)}.store>.v video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:40% 20%}
+.store .t{padding:clamp(44px,5vw,84px) clamp(24px,4vw,64px);display:flex;flex-direction:column;justify-content:center;gap:22px}
+.store h2{font-size:clamp(40px,4.7vw,78px)}
+.now{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:18px}.now::before{content:"";width:14px;height:14px;border-radius:50%;background:#a4aca7}.now.o::before{background:var(--ok)}
+.hrs{border-top:2px solid var(--ink)}.hrs div{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid #b9cfc6}.hrs dd{font-weight:600}
+.store .tel{font-family:var(--disp);font-weight:700;font-size:32px;text-decoration:none;line-height:1.1}
+.store iframe{width:100%;height:100%;min-height:380px;border:0;display:block}
+
+/* faq */
+.faq{padding-block:clamp(60px,8vw,130px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(24px,5vw,90px)}
+.faq .s{align-self:start;position:sticky;top:110px}.faq .s p{margin-top:20px;max-width:24em;color:var(--mut)}
+details{border-bottom:1px solid var(--line)}details:first-child{border-top:2px solid var(--ink)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:20px 0;font-weight:600;font-size:20px;line-height:1.3}summary::-webkit-details-marker{display:none}
+summary::after{content:"";flex:0 0 14px;height:14px;background:linear-gradient(currentColor,currentColor) center/14px 2px no-repeat,linear-gradient(currentColor,currentColor) center/2px 14px no-repeat;transition:rotate .3s var(--ease)}details[open] summary::after{background-size:14px 2px,0 0}
+details p{padding:0 40px 22px 0;max-width:38em;color:#3c423f}
+
+footer{background:var(--ink);color:#fff;overflow:clip;padding-top:clamp(50px,6vw,90px)}
+.fc{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:34px;font-size:16px}.fc h3{font-size:22px;margin-bottom:12px}.fc a{text-underline-offset:4px;text-decoration-color:#7c8581}.fc li{margin-bottom:7px}
+.fc .big{font-family:var(--disp);font-weight:700;font-size:clamp(28px,2.8vw,44px);line-height:1.04;letter-spacing:-.015em;max-width:11em}
+.fw{color:var(--mint);margin:clamp(30px,5vw,70px) auto -9vw;width:min(86vw,1500px)}
+.fw svg{width:100%;height:auto}
+.copy{position:relative;background:var(--ink);padding-block:18px;font-size:14.5px;color:#b4bbb7}
+
+/* dialogs */
+dialog{border:0;color:var(--ink);background:#fff;max-width:none;max-height:none}
+dialog::backdrop{background:rgba(16,20,18,.5)}
+.sheet{position:fixed;inset:0 0 0 auto;margin:0;height:100dvh;width:min(480px,100vw)}
+.sheet[open]{display:flex;flex-direction:column;animation:sin .4s var(--ease)}@keyframes sin{from{transform:translateX(100%)}}
+.sheet[open]::backdrop{animation:fin .3s}@keyframes fin{from{opacity:0}}
+.dh{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 16px 12px 24px}.dh h2{font-size:30px}
+.cl{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;flex:0 0 44px}.cl:hover{background:var(--stone)}.cl svg{width:20px;height:20px;stroke:currentColor;stroke-width:2.2;stroke-linecap:round}
+.db{flex:1;overflow:auto;padding:0 24px 20px;overscroll-behavior:contain}.df{padding:16px 24px calc(18px + env(safe-area-inset-bottom));box-shadow:0 -1px 0 var(--line)}
+.ph{display:flex;gap:6px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -24px;padding:0 24px;scroll-padding:24px;scrollbar-width:none}.ph img{height:min(44vh,430px);width:auto;scroll-snap-align:start;background:var(--stone);max-width:none}
+.pk{display:grid;gap:22px;padding-top:20px}.pk h2{font-size:34px}.pk .pr{font-size:22px;font-weight:600;margin-top:8px}.pk .pr s{font-size:17px;margin-left:8px}
+.fs{padding:14px 16px;background:var(--mint-l);font-size:16px;margin-bottom:6px}.fs .tr{height:8px;border-radius:4px;background:#fff;margin-top:10px;overflow:hidden}.fs i{display:block;height:100%;border-radius:4px;background:var(--ink);transition:width .5s var(--ease)}
+.ln{display:grid;grid-template-columns:76px minmax(0,1fr) auto;gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}.ln img{width:76px;height:98px;object-fit:cover;background:var(--stone)}
+.ln b{display:block;line-height:1.25}.ln small{display:block;font-size:14.5px;color:var(--mut);line-height:1.4;margin-top:2px}.ln .pp{font-weight:600;white-space:nowrap}
+.ln .ct{display:flex;align-items:center;gap:14px;margin-top:8px}
+.qt{display:inline-flex;align-items:center;box-shadow:inset 0 0 0 1px #aab2ad;border-radius:999px}.qt button{width:40px;height:40px;font-size:20px}.qt span{min-width:20px;text-align:center;font-weight:600}
+.rm{font-size:15px;text-decoration:underline;text-underline-offset:4px;color:var(--mut);min-height:40px}
+.tt{display:flex;justify-content:space-between;gap:14px;padding:3px 0}.tt.bg{font-size:21px;font-weight:600;padding:8px 0 14px}
+.bump{border:2px dashed var(--buy);padding:14px;margin:18px 0 4px}
+.bump label{display:grid;grid-template-columns:24px 60px 1fr;gap:12px;cursor:pointer;font-size:15px;line-height:1.4}.bump input{width:22px;height:22px;accent-color:var(--buy)}.bump img{width:60px;height:76px;object-fit:cover}.bump b{display:block;font-size:16px}
+.bump .s2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}.bump select{height:42px;border:1px solid #aab2ad;background:#fff;padding:0 10px;font-size:15px}
+.co{position:fixed;inset:0;width:100vw;height:100dvh;overflow:auto;background:var(--stone)}
+.cw{max-width:1060px;margin:0 auto;padding:18px 20px 70px}
+.ch{display:flex;justify-content:space-between;align-items:center;margin-bottom:22px}.ch svg.lg{width:72px;height:72px}
+.cg{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:20px;align-items:start}
+.cd{background:#fff;padding:clamp(20px,2.6vw,32px)}.cd+.cd{margin-top:12px}.cd h3{font-size:25px;margin-bottom:16px}
+.fl{display:block;font-weight:600;font-size:16px;margin-bottom:16px}.fl input,.fl textarea{display:block;width:100%;margin-top:6px;font-weight:400;font-size:17px;padding:13px 14px;border:1px solid #8c9591;background:#fff;border-radius:0}.fl input:focus,.fl textarea:focus{outline:3px solid var(--mint-d);outline-offset:0;border-color:var(--ink)}
+.fl .er{display:none;color:#b3261e;font-size:15px;margin-top:5px}.fl.bad input{border:2px solid #b3261e}.fl.bad .er{display:block}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.op{display:grid;grid-template-columns:20px 1fr;gap:12px;font-weight:600;padding:4px 0}.op input{margin-top:5px;width:18px;height:18px;accent-color:var(--ink)}.op small{display:block;font-weight:400;font-size:15px;color:var(--mut)}.op.x{opacity:.6}
+.up{max-width:760px}.up h2,.dn h2{font-size:clamp(34px,5vw,56px)}.up>p{margin:12px 0 22px}
+.uk{background:#fff;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}.uk>img{width:100%;height:100%;object-fit:cover}.uk .t{padding:26px;display:grid;gap:18px;align-content:start}
+.up .btn{margin-top:14px;min-height:62px;font-size:19px}.up .no{display:block;margin:14px auto 0;text-decoration:underline;text-underline-offset:4px;min-height:44px}
+.dn{max-width:640px}.dn .cd{margin:24px 0}
+.toast{position:fixed;inset:auto auto 26px 50%;translate:-50% 0;margin:0;border:0;background:var(--ink);color:#fff;padding:8px 10px 8px 22px;border-radius:999px;align-items:center;gap:14px;font-size:16px;max-width:calc(100vw - 24px);line-height:1.3}
+dialog .toast{inset:74px 16px auto auto;translate:none}
+.toast:popover-open{display:flex;animation:tin .35s var(--ease)}@keyframes tin{from{transform:translateY(24px);opacity:0}}
+.toast span{padding:9px 12px 9px 0}.toast button{background:#fff;color:var(--ink);border-radius:999px;padding:9px 16px;font-weight:600;white-space:nowrap}
+
+@supports(animation-timeline:view()){@media(prefers-reduced-motion:no-preference){.word{animation:wd linear both;animation-timeline:view();animation-range:entry 0% exit 60%}@keyframes wd{from{transform:translateX(6%)}to{transform:translateX(-4%)}}}}
+
+@media(max-width:1500px){.trust li{display:block;max-width:9em}.trust b{display:block}}
+@media(max-width:1180px){.hero .tx{max-width:47vw}.call{display:none}.facts{display:grid;gap:6px;font-size:16px}.facts li{padding-left:20px;position:relative}.facts li::before{content:"";position:absolute;left:2px;top:.55em;width:8px;height:8px;border-radius:50%;box-shadow:inset 0 0 0 2px var(--ink)}
+.hb nav a.x2{display:none}.after{grid-template-columns:1fr 1fr}.after .im.two2{display:none}}
+@media(max-width:1000px){
+.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.pc.big.rt{grid-column:span 2}
+.stage{grid-template-columns:1fr 1fr}.stage .pks{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:0 24px}
+.store{grid-template-columns:1fr 1fr}.store .mp{grid-column:1/-1}
+.fc{grid-template-columns:1fr 1fr}
+.bar .stg,.bar .typ{display:none}.sel.m{display:block}.bar{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+}
+@media(min-width:761px) and (max-width:1000px) and (orientation:portrait){
+.hero .tx{max-width:none;justify-content:flex-start;padding-top:140px}h1{font-size:clamp(60px,9.4vw,92px)}
+.hv{top:auto;width:72vw;height:75vw;bottom:-4vh}.trust{flex-direction:column;gap:18px}.tag{top:22%}}
+@media(max-width:860px){
+:root{--hh:56px}html{scroll-padding-top:55px}
+.hb{display:flex;justify-content:space-between;position:relative;gap:8px}.burger{display:grid;place-items:center;width:44px;height:44px;margin-left:-10px}.burger svg{width:24px;height:24px;stroke:currentColor;stroke-width:2;stroke-linecap:round;fill:none}
+.burger .xx{display:none}.menu .burger .xx{display:block}.menu .burger .oo{display:none}
+.sign,.solid .sign{position:absolute;left:50%;top:0;width:52px;margin-left:-26px;height:56px}.sign svg,.solid .sign svg{width:52px;height:52px;left:0;top:2px}
+.hr .srch,.hr .x3{display:none}.cartb{min-height:36px;padding:0 13px;font-size:15px;gap:6px}.cartb svg{width:17px;height:17px}.cnt{min-width:19px;height:19px;font-size:12px;padding:0 5px}
+.hb nav{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;gap:0;padding:6px var(--pad) 18px;box-shadow:0 24px 30px -20px rgba(0,0,0,.35);font-size:19px}
+.hb nav a,.hb nav a.x2{display:block;padding:14px 0;border-bottom:1px solid var(--line);background:none}
+header.site.menu{background:#fff}.menu .hb nav{display:flex}
+.leg{grid-template-columns:minmax(0,1fr)}.lf{min-height:0;height:min(112vw,620px)}.word{top:4%}.lp{margin:0 14px 14px}.fig{height:88%;bottom:4%}
+.reel{width:92px;bottom:20px;left:18px;font-size:13.5px}
+.after{grid-template-columns:1fr}.after .im{min-height:0;aspect-ratio:1/1.05}.after .im img{object-position:50% 20%}
+.gift{grid-template-columns:1fr}.gift .im{min-height:0;aspect-ratio:1/1}
+.faq{grid-template-columns:1fr}.faq .s{position:static}
+.jeans{display:flex;flex-direction:column;align-items:stretch;gap:20px}.jeans .t,.jeans .b,.jeans .c{padding-left:0;margin:0}.jeans .t{order:-1}.jeans .b{display:none}
+.rg{columns:2}
+.cg{grid-template-columns:1fr}
+}
+@media(max-width:760px){
+body{font-size:16.5px}.ann{font-size:12.5px}
+.ugc,.shop,.jeans,.rev,.faq{padding-block:28px 44px}h2{font-size:38px}
+.stage{padding-block:34px 44px}
+.hero{height:calc(100vh - var(--ann,35px));height:calc(100svh - var(--ann,35px));min-height:0;max-height:none;padding:64px var(--pad) 14px;display:flex;flex-direction:column}
+.hero .tx{display:block;height:auto;max-width:none;padding:0;text-align:center;flex:0 0 auto}
+h1{font-size:clamp(28px,8.6vw,34px);line-height:1.02}.hero .lead{font-size:clamp(15px,4.1vw,16.5px);line-height:1.42;margin-top:9px}.hero .cta{display:none}
+.hv{position:relative;inset:auto;width:auto;flex:1 1 auto;min-height:150px;margin:10px -8px 0}
+.tag{display:none}.hole{left:auto;right:4px;bottom:auto;top:2px;width:40px;height:40px}.hole svg{width:13px;height:13px}
+.hcard{position:absolute;z-index:5;left:14px;right:14px;bottom:8px;display:grid;grid-template-columns:50px minmax(0,1fr);gap:11px;align-items:center;background:#fff;padding:6px 14px 6px 6px;text-align:left;line-height:1.3}
+.hcard img{width:50px;height:58px;object-fit:cover}.hcard b{display:flex;justify-content:space-between;gap:8px;white-space:nowrap;font-size:15px}.hcard small{font-size:14px;color:var(--mut)}
+.trust{position:static;flex:0 0 auto;justify-content:space-between;gap:8px;margin-top:12px;text-align:center}.trust li{display:block;font-size:13.5px;flex:1}.trust b{display:block;font-size:clamp(21px,6vw,26px);line-height:1.1}
+.stage{display:flex;flex-direction:column;align-items:stretch;gap:18px}.stage .l{display:contents}.stage h2{text-align:center;font-size:36px}
+.tabs{display:flex;justify-content:space-between;margin:0;gap:4px}.tabs button{font-size:clamp(23px,7vw,30px);min-height:44px}.tabs button[aria-selected=true]{translate:none;text-decoration:underline;text-decoration-color:var(--mint-d);text-decoration-thickness:4px;text-underline-offset:7px}
+.stage .say{order:3;margin:0 auto;text-align:center;min-height:0;font-size:18px}.sp{order:2;width:92%;margin:0 auto}.stage .pks{order:4;display:block}.stage .all{display:block;text-align:center}
+.uh .btn{display:none}.mq{margin-top:20px}
+.lp{padding:22px 18px}.lp .btn{min-height:58px}
+.sh{display:block}.search{margin-top:14px}
+.bar{margin-top:14px;margin-inline:calc(var(--pad)*-1);padding-inline:14px}.sel select{padding:0 26px 0 13px;font-size:15px}.sel::after{right:12px}
+.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 10px}.pc.big .pi{aspect-ratio:1/1.1}
+.pm{grid-template-columns:minmax(0,1fr)}.pm .p{margin-top:3px;grid-row:3}.pc.big .pm .p{grid-row:auto}.pc.big .pm{grid-template-columns:minmax(0,1fr) auto}.pc.big .pm .p{margin:0}.pc.big .pm b{font-size:24px}
+.pc .snap{right:8px;bottom:8px;width:44px;height:44px}.pm b{font-size:16px}
+.after .t{padding:32px 20px 44px;gap:18px}.jeans h2{font-size:clamp(50px,15.5vw,74px)}.jeans .t p{margin-top:14px;font-size:17px}.jeans .c .n{font-size:28px;margin-bottom:14px}
+.rev h2{font-size:clamp(58px,19.5vw,100px)}.rg{columns:1;margin-top:28px}.rg figure{padding-bottom:26px}
+.gift .t{padding:32px 20px 44px}.gift .art{width:34%}.gift h2{font-size:33px}.gift .top p{margin-top:10px}
+.store{grid-template-columns:1fr}.store>.v{min-height:0;aspect-ratio:1/1.12}.store .t{padding:32px 20px 36px}.store iframe{min-height:280px;height:280px}
+.faq{gap:22px}summary{font-size:18px;padding:17px 0}
+.fc{grid-template-columns:1fr;gap:26px}
+.sheet{width:100vw}.sheet.pk1{inset:auto 0 0;height:auto;max-height:93dvh}.sheet.pk1[open]{animation-name:sup}@keyframes sup{from{transform:translateY(100%)}}
+.sheet.pk1 .ph img{height:34vh}.dh{padding-left:20px}.db{padding-inline:20px}.df{padding-inline:20px}.ph{margin-inline:-20px;padding-inline:20px;scroll-padding:20px}
+.two,.uk{grid-template-columns:1fr}.uk>img{aspect-ratio:4/3;object-position:50% 25%}
+}
+@media(max-width:760px) and (max-height:700px){.hcard{grid-template-columns:38px minmax(0,1fr);padding:4px 12px 4px 4px}.hcard img{width:38px;height:44px}.hcard b{font-size:14px}.hcard small{font-size:13px}.hv{margin-top:6px}}
+@media(max-width:350px){.ann{font-size:11.3px;padding-inline:6px}.sel select{padding:0 20px 0 11px}.sel::after{right:9px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition-duration:.01ms!important}html{scroll-behavior:auto}.mq{overflow-x:auto}}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<clipPath id="cpHero" clipPathUnits="objectBoundingBox"><path d="M0.0291 0.5000C0.0366 0.4512 0.0532 0.4046 0.0713 0.3607C0.0894 0.3168 0.1113 0.2756 0.1377 0.2368C0.1641 0.1980 0.1937 0.1590 0.2297 0.1280C0.2658 0.0970 0.3090 0.0660 0.3540 0.0508C0.3991 0.0356 0.4526 0.0329 0.5000 0.0368C0.5474 0.0407 0.5949 0.0567 0.6384 0.0741C0.6819 0.0914 0.7229 0.1142 0.7610 0.1408C0.7991 0.1673 0.8358 0.1978 0.8670 0.2334C0.8982 0.2690 0.9295 0.3099 0.9483 0.3543C0.9671 0.3988 0.9787 0.4510 0.9800 0.5000C0.9813 0.5490 0.9707 0.6007 0.9561 0.6482C0.9414 0.6956 0.9199 0.7434 0.8918 0.7847C0.8637 0.8259 0.8280 0.8667 0.7875 0.8957C0.7470 0.9247 0.6970 0.9477 0.6491 0.9588C0.6012 0.9699 0.5484 0.9663 0.5000 0.9622C0.4516 0.9581 0.4049 0.9479 0.3589 0.9341C0.3130 0.9204 0.2669 0.9039 0.2241 0.8798C0.1812 0.8556 0.1349 0.8269 0.1020 0.7892C0.0691 0.7515 0.0387 0.7020 0.0266 0.6538C0.0145 0.6056 0.0217 0.5488 0.0291 0.5000Z"/></clipPath>
+<clipPath id="cpStage" clipPathUnits="objectBoundingBox"><path d="M0.0291 0.5000C0.0366 0.4512 0.0532 0.4046 0.0713 0.3607C0.0894 0.3168 0.1113 0.2756 0.1377 0.2368C0.1641 0.1980 0.1937 0.1590 0.2297 0.1280C0.2658 0.0970 0.3090 0.0660 0.3540 0.0508C0.3991 0.0356 0.4526 0.0329 0.5000 0.0368C0.5474 0.0407 0.5949 0.0567 0.6384 0.0741C0.6819 0.0914 0.7229 0.1142 0.7610 0.1408C0.7991 0.1673 0.8358 0.1978 0.8670 0.2334C0.8982 0.2690 0.9295 0.3099 0.9483 0.3543C0.9671 0.3988 0.9787 0.4510 0.9800 0.5000C0.9813 0.5490 0.9707 0.6007 0.9561 0.6482C0.9414 0.6956 0.9199 0.7434 0.8918 0.7847C0.8637 0.8259 0.8280 0.8667 0.7875 0.8957C0.7470 0.9247 0.6970 0.9477 0.6491 0.9588C0.6012 0.9699 0.5484 0.9663 0.5000 0.9622C0.4516 0.9581 0.4049 0.9479 0.3589 0.9341C0.3130 0.9204 0.2669 0.9039 0.2241 0.8798C0.1812 0.8556 0.1349 0.8269 0.1020 0.7892C0.0691 0.7515 0.0387 0.7020 0.0266 0.6538C0.0145 0.6056 0.0217 0.5488 0.0291 0.5000Z"/></clipPath>
+<path id="wp" d="M-1.61 52.17C-2.13 52.2 -2.54 52.21 -3.06 52.35C-3.59 52.49 -4.26 52.75 -4.78 53.02C-5.31 53.3 -5.76 53.57 -6.24 53.98C-6.71 54.38 -7.23 54.92 -7.62 55.43C-8 55.94 -8.29 56.49 -8.53 57.04C-8.76 57.6 -8.93 58.26 -9.03 58.76C-9.13 59.27 -9.14 59.62 -9.14 60.05C-9.14 60.48 -9.14 60.85 -9.04 61.34C-8.95 61.84 -8.81 62.45 -8.58 63.01C-8.35 63.58 -8.02 64.21 -7.65 64.73C-7.28 65.25 -6.81 65.74 -6.34 66.15C-5.88 66.56 -5.38 66.91 -4.84 67.19C-4.3 67.47 -3.69 67.69 -3.12 67.84C-2.54 68 -1.9 68.09 -1.4 68.12C-0.9 68.15 -0.62 68.1 -0.11 68.02C0.4 67.94 1.09 67.85 1.67 67.65C2.24 67.46 2.82 67.18 3.33 66.86C3.84 66.54 4.29 66.2 4.73 65.75C5.17 65.31 5.66 64.7 5.98 64.19C6.3 63.69 6.48 63.32 6.66 62.74C6.84 62.17 6.99 61.34 7.05 60.75C7.12 60.17 7.11 59.79 7.04 59.25C6.97 58.7 6.84 58.03 6.65 57.47C6.46 56.92 6.26 56.44 5.91 55.91C5.56 55.39 4.97 54.73 4.54 54.31C4.11 53.89 3.84 53.67 3.33 53.38C2.83 53.09 2.05 52.74 1.51 52.54C0.96 52.35 0.57 52.27 0.05 52.21C-0.47 52.15 -1.09 52.15 -1.61 52.17ZM-28.49 -5.46C-28.6 -5.44 -28.64 -5.42 -28.71 -5.38C-28.78 -5.35 -28.85 -5.31 -28.92 -5.25C-28.99 -5.18 -29.07 -5.11 -29.14 -5C-29.21 -4.89 -29.29 -4.8 -29.35 -4.57C-29.43 -4.27 -29.55 -3.67 -29.63 -3.23C-29.7 -2.78 -29.74 -2.37 -29.79 -1.88C-29.83 -1.39 -29.85 -0.94 -29.89 -0.27C-29.94 0.4 -30.03 0.94 -30.05 2.15C-30.08 4.06 -30.05 8.15 -30.05 11.18C-30.05 14.21 -30.08 18.41 -30.05 20.32C-30.04 21.51 -29.95 22.04 -29.89 22.69C-29.84 23.33 -29.81 23.75 -29.74 24.19C-29.66 24.63 -29.51 25.08 -29.43 25.32C-29.37 25.5 -29.33 25.55 -29.26 25.65C-29.19 25.74 -29.1 25.83 -29.03 25.89C-28.96 25.95 -28.9 25.98 -28.82 26.01C-28.74 26.04 -28.69 26.06 -28.55 26.07C-27.73 26.08 -24.87 26.07 -23.92 26.08C-23.39 26.08 -23.13 26.11 -22.85 26.1C-22.57 26.09 -22.4 26.03 -22.26 26C-22.11 25.96 -22.07 25.92 -21.99 25.87C-21.91 25.82 -21.85 25.76 -21.8 25.69C-21.74 25.63 -21.7 25.56 -21.66 25.48C-21.63 25.4 -21.6 25.34 -21.58 25.22C-21.57 25.09 -21.53 24.97 -21.56 24.73C-21.64 24.15 -21.91 22.73 -22.07 21.72C-22.24 20.71 -22.41 19.45 -22.53 18.66C-22.65 17.86 -22.71 17.48 -22.77 16.94C-22.84 16.39 -22.86 15.94 -22.91 15.38C-22.96 14.81 -23.02 14.09 -23.06 13.55C-23.11 13 -23.13 12.64 -23.17 12.1C-23.22 11.55 -23.29 11.11 -23.33 10.27C-23.38 9.43 -23.44 8.53 -23.44 7.04C-23.44 5.56 -23.38 2.56 -23.36 1.34C-23.34 0.54 -23.35 0.32 -23.3 -0.27C-23.25 -0.86 -23.13 -1.61 -23.07 -2.2C-23 -2.8 -22.93 -3.39 -22.9 -3.82C-22.88 -4.25 -22.9 -4.59 -22.91 -4.78C-22.91 -4.89 -22.93 -4.94 -22.96 -5C-22.98 -5.06 -23.01 -5.1 -23.05 -5.14C-23.08 -5.18 -23.13 -5.22 -23.18 -5.24C-23.23 -5.27 -23.25 -5.29 -23.33 -5.3C-23.48 -5.32 -23.71 -5.37 -24.09 -5.38C-24.87 -5.41 -27.33 -5.44 -28.06 -5.45C-28.28 -5.46 -28.39 -5.47 -28.49 -5.46ZM43.66 -6.16C42.93 -6.09 42.2 -5.99 41.45 -5.78C40.71 -5.57 39.8 -5.21 39.19 -4.91C38.58 -4.6 38.18 -4.28 37.8 -3.95C37.41 -3.63 37.12 -3.28 36.88 -2.96C36.63 -2.63 36.48 -2.37 36.33 -1.99C36.19 -1.61 36.06 -1.04 36 -0.7C35.93 -0.36 35.92 -0.27 35.95 0.05C35.99 0.38 36.1 0.88 36.22 1.24C36.34 1.59 36.5 1.91 36.68 2.2C36.86 2.5 37.09 2.78 37.31 3C37.53 3.22 37.8 3.38 38.01 3.51C38.23 3.63 38.44 3.71 38.6 3.76C38.76 3.81 38.87 3.81 38.98 3.82C39.09 3.82 39.18 3.82 39.25 3.81C39.32 3.8 39.35 3.79 39.41 3.75C39.46 3.72 39.54 3.66 39.6 3.6C39.65 3.54 39.68 3.5 39.74 3.39C39.86 3.13 40.12 2.42 40.32 2.04C40.51 1.67 40.68 1.39 40.89 1.13C41.09 0.87 41.29 0.68 41.56 0.5C41.82 0.31 42.17 0.13 42.47 0C42.78 -0.13 42.99 -0.2 43.39 -0.26C43.78 -0.32 44.36 -0.37 44.84 -0.35C45.31 -0.33 45.8 -0.26 46.24 -0.13C46.68 -0.01 47.12 0.21 47.47 0.41C47.82 0.61 48.09 0.84 48.33 1.08C48.58 1.31 48.8 1.59 48.95 1.83C49.11 2.06 49.17 2.22 49.25 2.47C49.32 2.72 49.39 3.09 49.41 3.33C49.43 3.58 49.4 3.75 49.37 3.92C49.34 4.1 49.28 4.27 49.22 4.41C49.16 4.54 49.11 4.62 49.01 4.73C48.92 4.84 48.79 4.96 48.66 5.05C48.52 5.14 48.46 5.21 48.23 5.27C47.84 5.38 47.14 5.49 46.34 5.7C45.55 5.92 44.4 6.19 43.44 6.58C42.48 6.98 41.47 7.5 40.59 8.08C39.71 8.67 38.82 9.46 38.17 10.11C37.52 10.76 37.11 11.34 36.7 11.99C36.29 12.64 35.96 13.38 35.72 14.03C35.48 14.69 35.36 15.29 35.28 15.91C35.19 16.54 35.18 17.2 35.22 17.8C35.25 18.4 35.34 18.94 35.49 19.52C35.64 20.09 35.88 20.74 36.12 21.24C36.36 21.73 36.57 22.05 36.94 22.47C37.31 22.9 37.81 23.39 38.33 23.78C38.86 24.16 39.32 24.47 40.11 24.78C40.9 25.1 42.12 25.47 43.06 25.68C44.01 25.89 44.4 26 45.75 26.06C47.26 26.13 50.64 26.1 52.1 26.08C53.31 26.05 53.85 25.99 54.52 25.9C55.18 25.82 55.74 25.67 56.08 25.59C56.3 25.54 56.39 25.49 56.5 25.43C56.62 25.37 56.69 25.31 56.75 25.25C56.8 25.2 56.82 25.17 56.85 25.11C56.88 25.05 56.91 24.99 56.92 24.89C56.94 24.79 56.95 24.7 56.94 24.52C56.92 24.26 56.87 23.73 56.83 23.33C56.78 22.94 56.71 22.7 56.67 22.15C56.62 21.6 56.59 21.1 56.56 20.05C56.53 19 56.53 17.11 56.51 15.81C56.48 14.51 56.43 13.45 56.4 12.26C56.36 11.07 56.34 9.6 56.29 8.66C56.25 7.72 56.17 7.22 56.13 6.61C56.08 6 56.07 5.62 56.02 5C55.98 4.38 55.94 3.57 55.85 2.9C55.76 2.24 55.69 1.65 55.5 1.02C55.31 0.39 55.08 -0.22 54.72 -0.86C54.36 -1.51 53.8 -2.31 53.33 -2.85C52.87 -3.39 52.46 -3.71 51.94 -4.08C51.42 -4.46 50.9 -4.79 50.22 -5.08C49.53 -5.38 48.58 -5.67 47.85 -5.85C47.11 -6.03 46.51 -6.12 45.81 -6.17C45.11 -6.23 44.38 -6.22 43.66 -6.16ZM46.83 10.52C47.28 10.44 47.88 10.48 48.17 10.48C48.39 10.49 48.47 10.5 48.6 10.54C48.74 10.58 48.86 10.63 48.98 10.71C49.09 10.78 49.2 10.86 49.3 10.97C49.4 11.08 49.5 11.2 49.58 11.34C49.66 11.49 49.73 11.57 49.78 11.83C49.83 12.09 49.89 12.36 49.89 12.9C49.9 13.85 49.86 16.6 49.84 17.53C49.83 17.99 49.82 18.17 49.77 18.44C49.72 18.71 49.61 18.96 49.53 19.14C49.45 19.32 49.39 19.39 49.28 19.52C49.17 19.64 49.02 19.77 48.87 19.87C48.72 19.97 48.63 20.03 48.39 20.1C48.15 20.18 47.77 20.28 47.42 20.31C47.07 20.34 46.7 20.35 46.29 20.29C45.88 20.23 45.38 20.13 44.95 19.98C44.52 19.82 44.04 19.57 43.71 19.36C43.38 19.15 43.17 18.96 42.94 18.71C42.71 18.46 42.48 18.14 42.33 17.85C42.17 17.56 42.08 17.3 42 16.99C41.92 16.68 41.86 16.33 41.85 15.97C41.85 15.61 41.9 15.19 41.98 14.84C42.06 14.49 42.16 14.21 42.34 13.87C42.51 13.53 42.74 13.15 43.04 12.8C43.34 12.44 43.73 12.03 44.14 11.72C44.55 11.41 45.04 11.14 45.48 10.94C45.93 10.74 46.38 10.59 46.83 10.52ZM-49.35 -15.57C-50.18 -15.56 -50.78 -15.54 -51.34 -15.51C-51.91 -15.47 -52.24 -15.42 -52.74 -15.36C-53.24 -15.3 -53.55 -15.28 -54.35 -15.14C-55.32 -14.97 -57.42 -14.61 -58.55 -14.33C-59.68 -14.06 -60.61 -13.67 -61.13 -13.47C-61.42 -13.36 -61.53 -13.25 -61.67 -13.15C-61.8 -13.05 -61.86 -12.98 -61.94 -12.85C-62.02 -12.72 -62.07 -12.62 -62.15 -12.37C-62.37 -11.61 -62.97 -9.57 -63.26 -8.33C-63.55 -7.1 -63.76 -5.74 -63.88 -4.95C-63.99 -4.25 -63.97 -3.84 -63.98 -3.55C-63.99 -3.39 -63.97 -3.31 -63.96 -3.23C-63.95 -3.15 -63.93 -3.12 -63.91 -3.06C-63.88 -3.01 -63.84 -2.96 -63.8 -2.91C-63.76 -2.87 -63.7 -2.83 -63.66 -2.8C-63.61 -2.78 -63.59 -2.77 -63.55 -2.77C-63.5 -2.76 -63.46 -2.75 -63.39 -2.76C-63.32 -2.77 -63.23 -2.77 -63.12 -2.81C-63 -2.85 -62.89 -2.89 -62.69 -3.02C-61.93 -3.53 -59.78 -5.1 -58.55 -5.88C-57.32 -6.67 -56.17 -7.32 -55.32 -7.73C-54.47 -8.13 -53.86 -8.2 -53.44 -8.32C-53.13 -8.4 -52.95 -8.41 -52.8 -8.42C-52.66 -8.43 -52.62 -8.39 -52.53 -8.36C-52.44 -8.34 -52.34 -8.3 -52.26 -8.25C-52.18 -8.21 -52.12 -8.16 -52.06 -8.1C-52.01 -8.04 -51.97 -7.97 -51.93 -7.9C-51.9 -7.83 -51.87 -7.8 -51.86 -7.69C-51.84 -7.48 -51.79 -7.18 -51.83 -6.67C-51.87 -6.05 -51.95 -5.01 -52.1 -3.98C-52.26 -2.95 -52.58 -1.47 -52.75 -0.48C-52.92 0.5 -53.01 1.18 -53.12 1.94C-53.23 2.69 -53.32 3.41 -53.4 4.03C-53.48 4.66 -53.54 5.13 -53.6 5.7C-53.66 6.26 -53.72 6.88 -53.76 7.42C-53.8 7.96 -53.83 8.24 -53.86 8.92C-53.88 9.61 -53.89 10.56 -53.92 11.51C-53.94 12.46 -54.04 13.72 -54.03 14.62C-54.03 15.53 -53.91 16.09 -53.87 16.94C-53.83 17.78 -53.82 18.99 -53.79 19.68C-53.77 20.37 -53.78 20.43 -53.7 21.08C-53.63 21.72 -53.49 22.87 -53.34 23.55C-53.2 24.23 -52.98 24.8 -52.85 25.16C-52.74 25.45 -52.64 25.57 -52.55 25.7C-52.46 25.83 -52.41 25.87 -52.31 25.94C-52.22 26.01 -52.09 26.08 -51.99 26.12C-51.89 26.16 -51.84 26.17 -51.72 26.18C-51.6 26.19 -51.51 26.17 -51.29 26.17C-50.54 26.15 -48.29 26.08 -47.2 26.08C-46.12 26.07 -45.32 26.13 -44.78 26.12C-44.38 26.12 -44.16 26.05 -43.98 26.01C-43.84 25.99 -43.78 25.95 -43.71 25.91C-43.64 25.87 -43.61 25.85 -43.56 25.79C-43.51 25.74 -43.45 25.65 -43.42 25.59C-43.38 25.53 -43.37 25.5 -43.36 25.43C-43.35 25.36 -43.32 25.3 -43.34 25.16C-43.36 24.99 -43.4 24.78 -43.49 24.41C-43.7 23.54 -44.33 21.28 -44.62 19.95C-44.92 18.61 -45.11 17.28 -45.26 16.4C-45.41 15.51 -45.46 15.13 -45.53 14.62C-45.6 14.11 -45.64 13.75 -45.68 13.33C-45.71 12.91 -45.74 12.54 -45.76 12.1C-45.79 11.65 -45.8 11.37 -45.83 10.65C-45.86 9.88 -45.94 8.5 -45.97 7.53C-46 6.55 -46.02 5.73 -46.02 4.78C-46.02 3.84 -46 2.63 -45.96 1.83C-45.93 1.03 -45.85 0.52 -45.81 0C-45.76 -0.52 -45.74 -0.86 -45.69 -1.29C-45.64 -1.72 -45.63 -1.94 -45.5 -2.58C-45.37 -3.25 -45.12 -4.59 -44.91 -5.32C-44.71 -6.06 -44.47 -6.59 -44.28 -6.99C-44.09 -7.39 -43.93 -7.54 -43.76 -7.74C-43.59 -7.94 -43.42 -8.07 -43.28 -8.17C-43.14 -8.28 -43.04 -8.31 -42.9 -8.36C-42.77 -8.4 -42.64 -8.43 -42.47 -8.44C-42.3 -8.45 -42.17 -8.46 -41.88 -8.4C-41.58 -8.33 -41.06 -8.21 -40.65 -8.03C-40.23 -7.86 -39.96 -7.78 -39.41 -7.33C-38.84 -6.87 -37.7 -5.72 -37.23 -5.27C-36.89 -4.95 -36.71 -4.74 -36.56 -4.61C-36.47 -4.53 -36.41 -4.51 -36.34 -4.48C-36.28 -4.46 -36.23 -4.45 -36.18 -4.44C-36.14 -4.43 -36.12 -4.44 -36.08 -4.45C-36.03 -4.46 -35.97 -4.48 -35.92 -4.52C-35.86 -4.55 -35.83 -4.56 -35.77 -4.63C-35.69 -4.72 -35.58 -4.82 -35.45 -5.05C-35.19 -5.54 -34.53 -6.68 -34.17 -7.53C-33.81 -8.38 -33.45 -9.56 -33.28 -10.16C-33.14 -10.63 -33.14 -10.91 -33.13 -11.13C-33.12 -11.29 -33.14 -11.33 -33.18 -11.45C-33.23 -11.58 -33.29 -11.73 -33.38 -11.88C-33.47 -12.03 -33.51 -12.17 -33.72 -12.36C-33.93 -12.55 -34.13 -12.76 -34.62 -13.02C-35.14 -13.29 -35.83 -13.67 -36.83 -14C-37.82 -14.32 -39.58 -14.75 -40.59 -14.97C-41.6 -15.18 -42.28 -15.21 -42.9 -15.29C-43.53 -15.37 -43.77 -15.4 -44.35 -15.44C-44.94 -15.48 -45.56 -15.52 -46.4 -15.54C-47.23 -15.56 -48.53 -15.57 -49.35 -15.57ZM11.61 -15.94C11.5 -15.94 11.47 -15.91 11.4 -15.87C11.33 -15.84 11.26 -15.8 11.19 -15.73C11.13 -15.67 11.08 -15.62 11.01 -15.48C10.94 -15.34 10.84 -15.2 10.76 -14.89C10.64 -14.44 10.41 -13.41 10.3 -12.74C10.2 -12.08 10.15 -11.44 10.1 -10.91C10.05 -10.39 10.04 -9.99 10 -9.57C9.95 -9.15 9.89 -8.98 9.84 -8.39C9.79 -7.8 9.72 -6.94 9.68 -6.02C9.63 -5.1 9.6 -4.21 9.57 -2.85C9.54 -1.49 9.53 0.88 9.52 2.15C9.5 3.42 9.46 3.47 9.46 4.78C9.46 6.57 9.48 11.18 9.5 12.85C9.51 13.82 9.54 13.82 9.57 14.78C9.6 15.82 9.63 17.95 9.68 19.03C9.72 20.12 9.79 20.69 9.83 21.29C9.88 21.89 9.89 22.08 9.96 22.63C10.03 23.19 10.16 24.14 10.25 24.62C10.34 25.09 10.44 25.34 10.51 25.54C10.56 25.68 10.62 25.74 10.67 25.8C10.72 25.87 10.75 25.89 10.81 25.93C10.87 25.97 10.93 26.01 11.02 26.03C11.11 26.06 11.18 26.07 11.34 26.07C12.79 26.08 17.93 26.11 19.68 26.08C20.76 26.06 21.15 26.02 21.83 25.88C22.51 25.73 23.12 25.51 23.76 25.2C24.41 24.89 25.05 24.52 25.7 24C26.35 23.49 26.95 22.97 27.67 22.1C28.38 21.22 29.38 19.87 30.01 18.76C30.64 17.66 31.09 16.59 31.46 15.48C31.83 14.37 32.08 12.99 32.24 12.1C32.4 11.2 32.39 10.99 32.44 10.11C32.48 9.23 32.53 7.61 32.53 6.83C32.52 6.13 32.51 6.1 32.42 5.43C32.33 4.76 32.19 3.68 31.97 2.8C31.74 1.91 31.43 0.94 31.06 0.11C30.68 -0.73 30.25 -1.5 29.72 -2.2C29.19 -2.91 28.46 -3.64 27.9 -4.12C27.35 -4.61 26.97 -4.82 26.4 -5.12C25.82 -5.42 25.05 -5.73 24.46 -5.91C23.87 -6.08 23.33 -6.15 22.85 -6.18C22.37 -6.21 22.19 -6.23 21.56 -6.09C20.9 -5.94 19.48 -5.45 18.87 -5.28C18.39 -5.15 18.15 -5.09 17.9 -5.06C17.66 -5.02 17.54 -5.06 17.42 -5.07C17.29 -5.08 17.23 -5.11 17.15 -5.14C17.07 -5.18 17 -5.22 16.94 -5.28C16.87 -5.34 16.81 -5.41 16.76 -5.48C16.71 -5.56 16.66 -5.65 16.63 -5.75C16.6 -5.86 16.56 -5.94 16.56 -6.13C16.55 -6.5 16.5 -7.16 16.59 -7.96C16.68 -8.75 16.87 -9.83 17.09 -10.91C17.31 -12 17.77 -13.79 17.92 -14.46C17.97 -14.7 17.96 -14.82 17.96 -14.95C17.95 -15.07 17.94 -15.13 17.91 -15.22C17.89 -15.3 17.86 -15.36 17.81 -15.43C17.76 -15.5 17.7 -15.57 17.63 -15.62C17.57 -15.68 17.54 -15.7 17.42 -15.75C17.3 -15.79 17.18 -15.86 16.94 -15.87C16.28 -15.91 14.38 -15.96 13.49 -15.97C12.61 -15.98 11.96 -15.96 11.61 -15.94ZM19.95 -1.53C20.19 -1.56 20.19 -1.57 20.43 -1.53C20.72 -1.48 21.3 -1.36 21.67 -1.22C22.03 -1.08 22.31 -0.94 22.63 -0.71C22.95 -0.48 23.26 -0.23 23.59 0.16C23.91 0.55 24.3 1.06 24.58 1.61C24.87 2.17 25.1 2.81 25.29 3.49C25.48 4.18 25.61 5.17 25.7 5.7C25.79 6.18 25.83 6.18 25.86 6.67C25.9 7.15 25.91 8 25.91 8.6C25.91 9.2 25.9 9.78 25.86 10.27C25.81 10.75 25.81 10.9 25.66 11.51C25.52 12.12 25.24 13.3 24.98 13.98C24.73 14.66 24.46 15.13 24.15 15.59C23.84 16.05 23.45 16.42 23.12 16.72C22.79 17.03 22.46 17.23 22.15 17.4C21.84 17.57 21.61 17.65 21.24 17.73C20.86 17.8 20.27 17.84 19.89 17.85C19.52 17.86 19.21 17.83 18.98 17.79C18.75 17.75 18.65 17.69 18.49 17.61C18.34 17.52 18.23 17.46 18.07 17.3C17.91 17.13 17.73 16.93 17.55 16.61C17.36 16.29 17.16 16.01 16.97 15.38C16.78 14.74 16.54 13.6 16.42 12.8C16.3 11.99 16.28 11.67 16.23 10.54C16.18 9.28 16.13 6.49 16.13 5.27C16.13 4.25 16.16 3.91 16.24 3.23C16.32 2.54 16.48 1.68 16.59 1.18C16.71 0.68 16.81 0.49 16.95 0.22C17.09 -0.06 17.26 -0.29 17.42 -0.48C17.59 -0.68 17.76 -0.82 17.96 -0.95C18.15 -1.08 18.27 -1.17 18.6 -1.27C18.93 -1.36 19.64 -1.48 19.95 -1.53ZM-14.78 -15.94C-14.9 -15.93 -14.92 -15.91 -15 -15.87C-15.08 -15.82 -15.18 -15.75 -15.25 -15.69C-15.32 -15.62 -15.35 -15.6 -15.4 -15.48C-15.48 -15.33 -15.6 -15.15 -15.69 -14.78C-15.82 -14.22 -16.1 -12.79 -16.21 -12.1C-16.33 -11.41 -16.34 -11.15 -16.39 -10.65C-16.44 -10.14 -16.46 -9.66 -16.51 -9.09C-16.55 -8.51 -16.61 -7.96 -16.66 -7.2C-16.7 -6.45 -16.74 -5.66 -16.77 -4.57C-16.81 -3.48 -16.85 -1.7 -16.88 -0.65C-16.9 0.41 -16.93 0.56 -16.94 1.77C-16.95 4.03 -16.94 10.56 -16.94 12.9C-16.93 14.38 -16.91 14.87 -16.88 15.86C-16.85 16.85 -16.81 18.06 -16.77 18.87C-16.74 19.69 -16.71 20.18 -16.67 20.75C-16.62 21.33 -16.58 21.7 -16.51 22.31C-16.43 22.92 -16.31 23.88 -16.21 24.41C-16.12 24.94 -16 25.25 -15.93 25.48C-15.87 25.65 -15.8 25.72 -15.75 25.8C-15.69 25.87 -15.63 25.92 -15.58 25.95C-15.53 25.99 -15.51 26 -15.43 26.02C-15.35 26.04 -15.27 26.07 -15.11 26.07C-13.79 26.08 -9.26 26.1 -7.53 26.08C-6.13 26.05 -5.53 26.05 -4.73 25.91C-3.93 25.77 -3.39 25.53 -2.74 25.23C-2.1 24.93 -1.53 24.63 -0.86 24.11C-0.19 23.58 0.55 22.94 1.27 22.1C1.99 21.25 2.83 20.12 3.45 19.03C4.08 17.95 4.63 16.68 5.02 15.59C5.4 14.51 5.61 13.36 5.78 12.53C5.95 11.69 5.98 11.22 6.03 10.59C6.08 9.96 6.08 9.37 6.09 8.76C6.1 8.15 6.1 7.54 6.08 6.94C6.05 6.33 6.03 5.79 5.95 5.11C5.86 4.43 5.8 3.73 5.57 2.85C5.33 1.97 4.94 0.73 4.53 -0.16C4.12 -1.05 3.58 -1.83 3.1 -2.47C2.62 -3.11 2.21 -3.54 1.67 -3.99C1.12 -4.45 0.46 -4.88 -0.16 -5.2C-0.78 -5.52 -1.45 -5.76 -2.04 -5.92C-2.63 -6.08 -3.17 -6.17 -3.71 -6.18C-4.25 -6.2 -4.59 -6.16 -5.27 -6C-5.95 -5.83 -7.23 -5.37 -7.8 -5.21C-8.22 -5.09 -8.45 -5.08 -8.66 -5.05C-8.84 -5.03 -8.93 -5.06 -9.03 -5.08C-9.13 -5.09 -9.18 -5.11 -9.25 -5.14C-9.32 -5.18 -9.39 -5.21 -9.46 -5.28C-9.53 -5.35 -9.61 -5.44 -9.67 -5.54C-9.72 -5.63 -9.76 -5.7 -9.8 -5.86C-9.84 -6.02 -9.92 -6.18 -9.92 -6.51C-9.92 -6.9 -9.89 -7.45 -9.78 -8.23C-9.67 -9.01 -9.47 -10.13 -9.25 -11.18C-9.03 -12.23 -8.6 -13.89 -8.47 -14.52C-8.42 -14.73 -8.44 -14.84 -8.44 -14.95C-8.44 -15.05 -8.45 -15.09 -8.48 -15.16C-8.5 -15.23 -8.53 -15.3 -8.58 -15.38C-8.64 -15.45 -8.74 -15.56 -8.82 -15.62C-8.89 -15.68 -8.91 -15.71 -9.03 -15.75C-9.18 -15.79 -9.35 -15.89 -9.68 -15.91C-10.39 -15.95 -12.43 -15.96 -13.28 -15.97C-14.03 -15.97 -14.5 -15.96 -14.78 -15.94ZM-6.51 -1.53C-6.24 -1.57 -6.23 -1.58 -5.97 -1.54C-5.68 -1.49 -5.15 -1.37 -4.78 -1.23C-4.42 -1.09 -4.09 -0.92 -3.76 -0.69C-3.44 -0.46 -3.13 -0.21 -2.82 0.16C-2.5 0.54 -2.16 0.96 -1.87 1.56C-1.58 2.16 -1.26 2.98 -1.05 3.76C-0.85 4.54 -0.74 5.39 -0.64 6.24C-0.55 7.09 -0.48 8.15 -0.48 8.87C-0.48 9.59 -0.55 9.87 -0.64 10.54C-0.74 11.2 -0.85 12.11 -1.06 12.85C-1.26 13.58 -1.6 14.38 -1.88 14.95C-2.17 15.51 -2.44 15.88 -2.76 16.24C-3.07 16.6 -3.43 16.88 -3.76 17.1C-4.1 17.33 -4.45 17.49 -4.78 17.61C-5.12 17.73 -5.35 17.81 -5.75 17.84C-6.16 17.88 -6.89 17.86 -7.2 17.84C-7.43 17.83 -7.48 17.79 -7.63 17.72C-7.79 17.66 -7.93 17.6 -8.12 17.45C-8.3 17.3 -8.56 17.06 -8.74 16.83C-8.91 16.6 -9.02 16.48 -9.16 16.08C-9.34 15.56 -9.68 14.51 -9.83 13.76C-9.99 13.02 -10.05 12.28 -10.11 11.61C-10.17 10.94 -10.19 10.67 -10.22 9.73C-10.24 8.73 -10.27 6.62 -10.27 5.59C-10.27 4.57 -10.26 4.21 -10.21 3.55C-10.15 2.89 -10.05 2.17 -9.92 1.61C-9.8 1.06 -9.6 0.55 -9.46 0.22C-9.33 -0.11 -9.25 -0.18 -9.08 -0.38C-8.91 -0.57 -8.65 -0.82 -8.44 -0.96C-8.24 -1.11 -8.16 -1.15 -7.85 -1.25C-7.53 -1.34 -6.82 -1.48 -6.51 -1.53ZM-25.86 -15.94C-26.23 -15.93 -26.66 -15.84 -26.99 -15.75C-27.32 -15.66 -27.58 -15.54 -27.85 -15.38C-28.12 -15.23 -28.39 -15.03 -28.6 -14.83C-28.81 -14.64 -28.96 -14.42 -29.09 -14.19C-29.22 -13.97 -29.32 -13.75 -29.39 -13.49C-29.46 -13.24 -29.51 -12.97 -29.52 -12.69C-29.53 -12.4 -29.5 -12.04 -29.45 -11.77C-29.39 -11.51 -29.31 -11.29 -29.2 -11.08C-29.09 -10.86 -28.97 -10.68 -28.78 -10.49C-28.6 -10.29 -28.35 -10.08 -28.12 -9.93C-27.88 -9.77 -27.71 -9.66 -27.37 -9.55C-27.03 -9.44 -26.42 -9.3 -26.08 -9.26C-25.73 -9.21 -25.63 -9.23 -25.27 -9.29C-24.91 -9.35 -24.27 -9.51 -23.92 -9.64C-23.58 -9.77 -23.39 -9.91 -23.17 -10.08C-22.95 -10.24 -22.75 -10.45 -22.59 -10.65C-22.43 -10.84 -22.34 -10.99 -22.24 -11.24C-22.14 -11.49 -22.03 -11.9 -21.98 -12.15C-21.93 -12.4 -21.93 -12.49 -21.96 -12.74C-21.99 -12.99 -22.08 -13.4 -22.17 -13.66C-22.26 -13.92 -22.32 -14.08 -22.48 -14.3C-22.64 -14.52 -22.89 -14.8 -23.12 -15C-23.35 -15.19 -23.59 -15.36 -23.87 -15.49C-24.15 -15.63 -24.45 -15.73 -24.78 -15.81C-25.12 -15.88 -25.49 -15.95 -25.86 -15.94Z" fill-rule="evenodd"/>
+<symbol id="peb" viewBox="-104 -104 208 208"><path d="M-98.1 -0.0C-96.5 -10.2 -93.1 -19.9 -89.3 -29.0C-85.5 -38.2 -81.0 -46.8 -75.5 -54.8C-70.0 -62.9 -63.8 -71.0 -56.3 -77.5C-48.8 -84.0 -39.8 -90.4 -30.4 -93.6C-21.0 -96.7 -9.9 -97.3 0.0 -96.5C9.9 -95.7 19.8 -92.3 28.8 -88.7C37.9 -85.1 46.4 -80.4 54.4 -74.8C62.3 -69.3 69.9 -63.0 76.5 -55.5C83.0 -48.1 89.5 -39.6 93.4 -30.3C97.3 -21.1 99.7 -10.2 100.0 0.0C100.3 10.2 98.1 21.0 95.0 30.9C91.9 40.8 87.5 50.7 81.6 59.3C75.8 67.9 68.3 76.4 59.9 82.4C51.5 88.5 41.0 93.3 31.1 95.6C21.1 97.9 10.1 97.2 0.0 96.3C-10.1 95.4 -19.8 93.3 -29.4 90.4C-39.0 87.6 -48.6 84.2 -57.5 79.1C-66.4 74.1 -76.1 68.1 -82.9 60.2C-89.8 52.4 -96.1 42.1 -98.6 32.0C-101.2 22.0 -99.7 10.2 -98.1 -0.0Z"/></symbol>
+<symbol id="logo" viewBox="-104 -104 208 208"><path d="M-98.1 -0.0C-96.5 -10.2 -93.1 -19.9 -89.3 -29.0C-85.5 -38.2 -81.0 -46.8 -75.5 -54.8C-70.0 -62.9 -63.8 -71.0 -56.3 -77.5C-48.8 -84.0 -39.8 -90.4 -30.4 -93.6C-21.0 -96.7 -9.9 -97.3 0.0 -96.5C9.9 -95.7 19.8 -92.3 28.8 -88.7C37.9 -85.1 46.4 -80.4 54.4 -74.8C62.3 -69.3 69.9 -63.0 76.5 -55.5C83.0 -48.1 89.5 -39.6 93.4 -30.3C97.3 -21.1 99.7 -10.2 100.0 0.0C100.3 10.2 98.1 21.0 95.0 30.9C91.9 40.8 87.5 50.7 81.6 59.3C75.8 67.9 68.3 76.4 59.9 82.4C51.5 88.5 41.0 93.3 31.1 95.6C21.1 97.9 10.1 97.2 0.0 96.3C-10.1 95.4 -19.8 93.3 -29.4 90.4C-39.0 87.6 -48.6 84.2 -57.5 79.1C-66.4 74.1 -76.1 68.1 -82.9 60.2C-89.8 52.4 -96.1 42.1 -98.6 32.0C-101.2 22.0 -99.7 10.2 -98.1 -0.0Z" fill="var(--ink)"/><use href="#wp" fill="#fff"/></symbol>
+<symbol id="plus" viewBox="0 0 18 18"><path d="M9 2v14M2 9h14"/></symbol>
+<symbol id="x" viewBox="0 0 20 20"><path d="M3 3l14 14M17 3L3 17"/></symbol>
+</defs></svg>
+
+<div class="ann">Besplatna dostava preko 10.000 RSD · Plaćanje pouzećem</div>
+<header class="site"><div class="hb pad">
+<button class="burger" id="burger" type="button" aria-label="Meni" aria-expanded="false" aria-controls="nav"><svg class="oo" viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h18"/></svg><svg class="xx" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+<nav id="nav" aria-label="Glavna navigacija"><a href="#prodavnica">Prodavnica</a><a href="#helanke">Helanke</a><a href="#pokloni">Pokloni</a><a href="#radnja" class="x2">Shop u Beogradu</a><a href="#pitanja" class="x2">Pitanja</a></nav>
+<a class="sign" href="#top" aria-label="Tibba, na početak"><svg aria-hidden="true"><use href="#logo"/></svg></a>
+<div class="hr"><button class="ib srch" id="goSearch" type="button"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21"/></svg>Traži</button>
+<button class="ib cartb" id="openCart" type="button"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>Korpa<span class="cnt" id="cnt"></span></button></div>
+</div></header>
+
+<main id="top">
+<section class="hero pad">
+<div class="tx"><h1>Garderoba koja prati tvoje majčinstvo.</h1>
+<p class="lead">Pažljivo birani materijali i krojevi koji se prilagođavaju tvom telu: tokom trudnoće, dojenja i dugo posle toga.</p>
+<div class="cta"><a class="btn" href="#prodavnica">Pogledaj kolekciju</a><a class="lnk" href="#helanke">Bestseler: helanke za trudnice</a></div></div>
+<div class="hv" id="hv"><div class="clip"><video id="heroVid" src="img/v2/hero.mp4" poster="img/v2/hero-poster.webp" autoplay muted loop playsinline preload="auto" aria-label="Trudnica u pletenom Cotton Form setu sedi u fotelji, krupni kadrovi pletiva"></video></div>
+<button class="hole" id="hole" type="button" aria-label="Pauziraj video"><svg class="pa" viewBox="0 0 16 16"><path d="M3 2h3.5v12H3zM9.500 2H13v12H9.500z"/></svg><svg class="pl" viewBox="0 0 16 16"><path d="M4 2l10 6-10 6z"/></svg></button>
+<button class="tag" id="tag" type="button" data-p="36210"><span class="str"></span><div class="body"><svg aria-hidden="true"><use href="#peb"/></svg><b>Cotton Form set</b><span>13.790 RSD</span><i>Izaberi boju</i></div></button>
+<button class="hcard" type="button" data-p="36210"><img src="img/p36210-2.webp" alt=""><span><b><span>Cotton Form set</span><span>13.790 RSD</span></b><small>100% pamuk, pleteno u Srbiji</small></span></button></div>
+<ul class="trust"><li><b>10+</b> godina Tibba helanki</li><li><b>47.500</b> pratilaca na Instagramu</li><li><b>100%</b> proizvodnja u Srbiji</li></ul>
+</section>
+
+<section class="stage pad" id="faze" aria-labelledby="fzh">
+<div class="l"><h2 id="fzh">Za koju fazu biraš?</h2><div class="tabs" id="tabs" role="tablist" aria-label="Faza"></div><p class="say" id="say"></p></div>
+<div class="sp"><div class="clip" id="spc"></div></div>
+<div class="pks" id="stg" role="tabpanel"></div>
+</section>
+
+<section class="leg" id="helanke" data-field aria-labelledby="lgh">
+<div class="lf"><div class="word" aria-hidden="true">Helanke</div><div class="fig" id="fig"></div>
+<div class="call l" style="top:41%">Dubok umetak za trudnički stomak</div><div class="call r" style="top:56%">Pamuk 95%, elastin&nbsp;5%</div><div class="call r" style="top:80%">Nogavice duže od standardnih, i za visoke žene</div>
+<button class="reel" type="button" data-p="24436"><video data-src="img/biciklisticke.mp4" poster="img/biciklisticke-poster.webp" muted loop playsinline preload="none" aria-hidden="true"></video><span>Ima i biciklističkih, 2.490 RSD</span></button></div>
+<div class="lp"><div><h2 id="lgh">Helanke za trudnice</h2><p class="sub">„Trudnička moda podrazumeva bar 3 para ovog neizostavnog odevnog komada u ormaru svake žene.“</p></div>
+<ul class="facts"><li>Dubok umetak za trudnički stomak</li><li>Nogavice duže od standardnih, i za visoke žene</li><li>Pamuk 95%, elastin 5%</li></ul>
+<div class="tiers" id="tiers" role="radiogroup" aria-label="Broj pari"></div>
+<div class="og" id="lcol"></div><div class="og" id="lsz"></div>
+<div><button class="btn buy w" id="ladd" type="button"></button><p class="fine" style="margin-top:12px;text-align:center" id="lnote"></p></div>
+<a class="lnk" style="text-align:center" id="lmore" href="helanke-v2.html">Sve o helankama i poređenje sa običnim</a></div>
+</section>
+
+<section class="ugc" aria-labelledby="ugh"><div class="uh pad"><div><h2 id="ugh">Mame koje nose Tibbu</h2><p>Snimci sa njihovih Instagram profila.</p></div><button class="btn line" id="mqs" type="button" aria-pressed="false">Zaustavi traku</button></div>
+<div class="mq" id="mq"><div class="mqt" id="mqt"></div></div></section>
+
+<section class="shop" id="prodavnica" aria-labelledby="prh"><div class="pad">
+<div class="sh"><h2 id="prh">Cela prodavnica</h2><div class="search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21"/></svg><input id="q" type="search" placeholder="haljina, pamuk, teget…" aria-label="Traži po prodavnici" autocomplete="off"><button id="qx" type="button" aria-label="Obriši pretragu" hidden>&times;</button></div></div>
+<div class="bar"><div class="stg" id="fs" role="group" aria-label="Faza"></div><div class="typ" id="ft" role="group" aria-label="Vrsta"></div>
+<div class="sel m" id="ms"><select aria-label="Faza"></select></div><div class="sel m" id="mt"><select aria-label="Vrsta"></select></div><div class="sel" id="mz"><select aria-label="Moja veličina"></select></div></div>
+<p class="res" aria-live="polite"><span id="res"></span><button class="lnk" id="rst" type="button" hidden>Poništi filtere</button></p>
+<div class="grid" id="grid"></div><div class="more"><button class="btn line" id="more" type="button"></button></div>
+</div></section>
+
+<section class="after on-dark" aria-labelledby="afh">
+<div class="im"><img src="img/v2/knit-set.webp" alt="Žena u Cotton Edit kardiganu preko bele košulje" loading="lazy"></div>
+<div class="t"><h2 id="afh">Nije samo za trudnoću.</h2><p>Krojeno za promene tela. Dizajnirano da ostane u tvom ormaru i kada trudnoća prođe.</p>
+<div id="afp"></div><button class="btn w" type="button" data-go="posle">Pogledaj odeću za posle trudnoće</button></div>
+<div class="im two2"><img src="img/v2/knit-sedi.webp" alt="Trudnica u istom kardiganu, vezanom kaišem iznad stomaka" loading="lazy" style="object-position:50% 40%"></div>
+</section>
+
+<section class="jeans pad" aria-labelledby="jnh">
+<div class="a"><img src="img/v2/farmerke.webp" alt="Soft Waist farmerke uz Cool Moms majicu" loading="lazy"></div>
+<div class="t"><h2 id="jnh">Tajna je u kroju.</h2><p>Soft Waist farmerke su bez klasičnog dugmeta i bez stezanja, sa mekim, diskretnim pojasom koji se prilagođava telu. Izgledaju kao farmerke koje bi svakako nosila. Trudna ili ne.</p></div>
+<div class="b"><img src="img/p35694-1.webp" alt="Mekani elastični pojas farmerki preko stomaka" loading="lazy"></div>
+<div class="c"><p class="n">200 pari prodato za jedan vikend.</p><button class="btn buy w" type="button" data-p="35694">Izaberi veličinu · 6.590 RSD</button></div>
+</section>
+
+<section class="rev" id="utisci" aria-labelledby="rvh"><div class="pad">
+<h2 id="rvh">„Ne izlazim iz njih“</h2><p class="who">Odgovor na naš story o helankama. Ostale poruke su isto prenete od reči do reči.</p>
+<div class="rg">
+<figure class="xl"><blockquote>„Mame trudnice da li znate za @tibba.clothes trudnicke helanke? Savrsene su!“</blockquote><figcaption><b>Dušica</b>, helanke</figcaption></figure>
+<figure><blockquote>„Bez @tibba.clothes ne mogu da zamislim trudnoću jer njihove stvari su toliko udobne, pokretljive, mekane i osećaj je kao da nemaš ništa na sebi.“</blockquote><figcaption><b>Jelena</b>, helanke Balance</figcaption></figure>
+<figure><blockquote>„Uzela sam M broj i neverovatno koliko je udoban i prijatan - nosim ga sa sobom u porodilište definitivno“</blockquote><figcaption><b>Teodora</b>, brushalter All Day Bra</figcaption></figure>
+<figure class="xl"><blockquote>„Divni ste!!!Juče mi je stigla crna trenerka, udobna,divan materjal, sjajan kroj!“</blockquote><figcaption><b>Maja</b>, trenerka</figcaption></figure>
+<figure><blockquote>„Najudobnija @tibba.clothes haljina, koju ću slatko nositi i nakon trudnoće 🤍“</blockquote><figcaption><b>Marija</b>, haljina</figcaption></figure>
+<figure><blockquote>„Svaki komad koji sam porucila je savršen... nijedne helanke nisu kao Tibba 🍀 Hvala Vama sto postojite“</blockquote><figcaption>Poruka na Instagramu, helanke</figcaption></figure>
+<figure class="xl"><blockquote>„Prelepa, preudobna, prava stvar za trudnice i porodilje.Savrsen pamuk“</blockquote><figcaption>Poruka na Instagramu, spavaćica</figcaption></figure>
+</div></div></section>
+
+<section class="gift" id="pokloni" aria-labelledby="gfh">
+<div class="im"><img src="img/v2/cool-par.webp" alt="Žena u Cool Moms i muškarac u Cool Dads majici, leđima, na crvenoj pozadini" loading="lazy"></div>
+<div class="t"><div class="top"><div class="art" aria-hidden="true"></div><div><h2 id="gfh">Pokloni za ceo klub.</h2><p>Ilustraciju za Cool Moms majicu crtala je @mici.et.</p></div></div><div id="gfp"></div></div>
+</section>
+
+<section class="store" id="radnja" aria-labelledby="sth">
+<div class="v"><video data-src="img/v2/shop.mp4" poster="img/v2/shop-poster.webp" muted loop playsinline preload="none" aria-label="Izlog Tibba radnje u Čumićevom sokačetu"></video></div>
+<div class="t"><h2 id="sth">Dođi da probaš.</h2><p>Čumićevo sokače, lokal 39, Beograd. Ako nisi sigurna oko veličine, pozovi nas ili piši pre porudžbine.</p>
+<p class="now" id="now"></p>
+<dl class="hrs"><div><dt>Ponedeljak – petak</dt><dd>11 – 19 h</dd></div><div><dt>Subota</dt><dd>10 – 14 h</dd></div><div><dt>Nedelja</dt><dd>ne radimo</dd></div></dl>
+<div><a class="tel" href="tel:+381605246626">060 524 6626</a><br><a class="lnk" href="mailto:info@tibba.rs">info@tibba.rs</a></div></div>
+<div class="mp"><iframe src="https://www.google.com/maps?q=Tibba%2C%20%C4%8Cumi%C4%87evo%20soka%C4%8De%2039%2C%20Beograd&hl=bs&z=17&output=embed" title="Tibba shop na mapi: Čumićevo sokače, lokal 39, Beograd" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
+</section>
+
+<section class="faq pad" id="pitanja" aria-labelledby="fqh">
+<div class="s"><h2 id="fqh">Pre nego što poručiš</h2><p>Nema odgovora ovde? <a class="lnk" href="https://www.instagram.com/tibba.clothes/" target="_blank" rel="noopener">Piši nam na Instagramu</a> ili pozovi radnju.</p></div>
+<div>
+<details open><summary>Koliko košta dostava i kako plaćam?</summary><p>Šaljemo GLS-om širom Srbije. Dostava je 451 RSD, sa uključenom naknadom za pouzeće, a preko 10.000 RSD je besplatna. Plaćaš kuriru pri preuzimanju. Plaćanje karticom stiže uskoro.</p></details>
+<details><summary>Kako da odredim veličinu?</summary><p>Tibba garderoba je od veoma prilagodljivog materijala, pa se veličina najbolje bira prema visini, težini i mesecu trudnoće. Pitaj nas slobodno, pomoći ćemo ti da odabereš pravu.</p></details>
+<details><summary>Mogu li da zamenim veličinu ili vratim artikal?</summary><p>Možeš. Proizvod treba da bude nenošen, neopran i neoštećen. Pre slanja nam piši na info@tibba.rs (ime i prezime, broj porudžbine, proizvod i razlog), a mi šaljemo uputstvo. Povratnu poštarinu plaća kupac, osim ako je greška naša ili je paket stigao oštećen.</p></details>
+<details><summary>Od kog materijala su Tibba kolekcije?</summary><p>Većinom od kvalitetnih prirodnih materijala: fine viskoze ili pamuka sa elastinom. Tačan sastav piše uz svaki proizvod.</p></details>
+<details><summary>Gde se Tibba proizvodi?</summary><p>Ceo proces proizvodnje se odvija u Srbiji.</p></details>
+</div></section>
+</main>
+
+<footer class="on-dark"><div class="fc pad">
+<p class="big">Garderoba koju nećeš spakovati nakon porođaja.</p>
+<div><h3>Kupovina</h3><ul><li><a href="#prodavnica">Cela prodavnica</a></li><li><a href="#helanke">Helanke za trudnice</a></li><li><a href="#pokloni">Pokloni</a></li><li><a href="#pitanja">Dostava, veličine i zamena</a></li></ul></div>
+<div><h3>Tibba shop</h3><p>Čumićevo sokače, lokal 39, Beograd<br>Pon–Pet 11–19 h, Sub 10–14 h</p></div>
+<div><h3>Pomoć</h3><ul><li><a href="tel:+381605246626">060 524 6626</a></li><li><a href="mailto:info@tibba.rs">info@tibba.rs</a></li><li><a href="https://www.instagram.com/tibba.clothes/" target="_blank" rel="noopener">Instagram</a></li></ul></div>
+</div><div class="fw" aria-hidden="true"><svg viewBox="-64 -17 125 48"><use href="#wp" fill="currentColor"/></svg></div><p class="copy pad">© 2026 Tibba Clothes · Made in Serbia</p></footer>
+
+<dialog class="sheet" id="sheet" aria-labelledby="shT"><div class="dh"><h2 id="shT"></h2><button class="cl" type="button" data-x aria-label="Zatvori"><svg><use href="#x"/></svg></button></div><div class="db" id="db"></div><div class="df" id="df"></div></dialog>
+
+<dialog class="co" id="co" aria-label="Porudžbina"><div class="cw">
+<div class="ch"><svg class="lg" role="img" aria-label="Tibba"><use href="#logo"/></svg><button class="btn line" id="back" type="button">Nazad na korpu</button></div>
+<div id="cM"><form id="cf" novalidate><div class="cg"><div>
+<div class="cd"><h3>Podaci za dostavu</h3>
+<label class="fl">Ime i prezime<input name="ime" autocomplete="name" required><span class="er">Upiši ime i prezime.</span></label>
+<div class="two"><label class="fl">Telefon<input name="tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="06x xxx xxxx" required><span class="er">Upiši ispravan broj, kurir te zove na njega.</span></label><label class="fl">Email (nije obavezno)<input name="mail" type="email" autocomplete="email"></label></div>
+<label class="fl">Ulica i broj<input name="adresa" autocomplete="street-address" required><span class="er">Upiši ulicu i broj.</span></label>
+<div class="two"><label class="fl">Grad ili mesto<input name="grad" autocomplete="address-level2" required><span class="er">Upiši grad ili mesto.</span></label><label class="fl">Poštanski broj (nije obavezno)<input name="pb" inputmode="numeric" autocomplete="postal-code"></label></div>
+<label class="fl" style="margin:0">Napomena (nije obavezno)<textarea name="nap" rows="2" placeholder="npr. mesec trudnoće, ako želiš da proverimo veličinu"></textarea></label></div>
+<div class="cd"><h3>Dostava i plaćanje</h3>
+<label class="op"><input type="radio" name="pl" value="cod" checked><span>Pouzećem, GLS kurirom<small>Plaćaš kuriru pri preuzimanju. GLS te obaveštava SMS-om ili email-om pre isporuke.</small></span></label>
+<label class="op x"><input type="radio" name="pl" value="card" disabled><span>Platna kartica, uskoro<small>Kada bude dostupno, dostava će biti 401 RSD.</small></span></label></div>
+</div><div class="cd" style="position:sticky;top:12px;margin:0"><h3>Tvoja porudžbina</h3><div id="cS"></div><button class="btn buy w" type="submit">Potvrdi porudžbinu</button><p class="fine" style="margin-top:12px">Ako veličina ne odgovara, menjamo je. Artikal treba da bude nenošen i neopran.</p></div></div></form></div>
+<div id="cU" class="up" hidden><h2>Dodaj još jedan komad u isti paket</h2><p>Porudžbina je rezervisana. Ovo stiže zajedno sa njom, bez dodatne poštarine.</p><div class="uk" id="uk"></div><button type="button" class="btn buy w" id="uY"></button><button type="button" class="no" id="uN">Ne, hvala, završi porudžbinu</button></div>
+<div id="cD" class="dn" hidden><h2>Hvala na porudžbini!</h2><p id="dT" style="margin-top:14px"></p><div class="cd" id="dS"></div><button class="btn" type="button" id="dB">Nazad u prodavnicu</button></div>
+</div></dialog>
+<div class="toast" id="toast" popover="manual" role="status"></div>
+<script>
+// Catalogue = tibba.rs Store API, 2026-10-31 (in-stock only). Prices are the brand's own. t = name, k = what it is (split from the brand's product name).
+const CATALOG=[{"id":36210,"n":"Cotton Form set – pleteni komplet","p":13790,"r":13790,"c":["novo","set","trud"],"col":["Off white","Tamno braon"],"sz":[],"o":[],"img":["p36210-1.webp","p36210-2.webp"],"comp":"Pamuk 100%","t":"Cotton Form set","k":"Pleteni komplet"},{"id":36213,"n":"Cotton Edit Kardigan","p":11190,"r":11190,"c":["dan","maj","novo","post","set","trud"],"col":["Crna"],"sz":[],"o":[],"img":["p36213-1.webp","p36213-2.webp"],"comp":"Pamuk 100%","t":"Cotton Edit kardigan","k":"Pleteni kardigan"},{"id":35694,"n":"Soft Waist farmerke","p":6590,"r":6590,"c":["bs","dan","pant","post","trud"],"col":["Crni Teksas","Plavi Teksas"],"sz":["S/M","L/XL"],"o":[],"img":["p35694-1.webp","p35694-2.webp"],"comp":"Pamuk 96% Polyester 3% Elastin 1%","t":"Soft Waist farmerke","k":"Mekan pojas umesto dugmeta"},{"id":35180,"n":"Basic majice za trudnice","p":2590,"r":2590,"c":["bs","maj","trud"],"col":["Crna","Off white","Teget"],"sz":["S","M","L","XL"],"o":[],"img":["p35180-1.webp","p35180-2.webp"],"comp":"Pamuk 92% Elastin 8%","t":"Basic majica","k":"Majica za trudnice"},{"id":35217,"n":"Haljina „Terra“","p":4590,"r":4590,"c":["dan","halj"],"col":[],"sz":["S/M","L/XL"],"o":[],"img":["p35217-1.webp","p35217-2.webp"],"comp":"","t":"Terra","k":"Haljina"},{"id":35193,"n":"Essential pantalone za trudnice","p":3490,"r":3490,"c":["bs","dan","hel","pant","trud"],"col":["Braon","Crna","Teget"],"sz":["S","M","L","XL","XXL"],"o":[],"img":["p35193-1.webp","p35193-2.webp"],"comp":"Viskoza 48% Polyester 47% Elastin 5%","t":"Essential pantalone","k":"Pantalone za trudnice"},{"id":35175,"n":"Beyond Nine Dress","p":9390,"r":9390,"c":["halj"],"col":["Caffe Latte","Žuta"],"sz":["S/M","L/XL"],"o":[],"img":["p35175-1.webp","p35175-2.webp"],"comp":"Liocel (tencel) 100%","t":"Beyond Nine","k":"Haljina"},{"id":35154,"n":"Cloud Fit pantalone","p":2690,"r":2690,"c":["pant","trud"],"col":[],"sz":["S","M","L","XL","XXL"],"o":[],"img":["p35154-1.webp","p35154-2.webp"],"comp":"Pamuk 47% Modal 47% Elastin 6%","t":"Cloud Fit","k":"Pantalone za trudnice"},{"id":35103,"n":"Essential Zip Majica","p":3490,"r":3490,"c":["dan","doj","maj"],"col":["Caffe Latte","Žuta"],"sz":["S/M","L/XL"],"o":[],"img":["p35103-1.webp","p35103-2.webp"],"comp":"Pamuk 100%","t":"Essential Zip","k":"Majica za dojenje"},{"id":34882,"n":"T-SHIRT FATHER","p":4590,"r":4590,"c":["maj","pok"],"col":[],"sz":["Uni Size"],"o":[],"img":["p34882-1.webp","p34882-2.webp"],"comp":"Pamuk 95% Elastin 5%","t":"Father","k":"Majica za tate"},{"id":34405,"n":"„CUDDLE BUMP“ Trudničke gaćice sa dubokim pojasom","p":790,"r":790,"c":["trud","ves"],"col":["Bela","Bež","Crna"],"sz":["S","M","L","XL"],"o":[],"img":["p34405-1.webp","p34405-2.webp"],"comp":"","t":"Cuddle Bump","k":"Trudničke gaćice sa dubokim pojasom"},{"id":34389,"n":"„EMBRACE SHAPER“ Majica za dojenje sa blagim oblikovanjem","p":2490,"r":2490,"c":["doj","maj","trud","ves"],"col":["Bela","Bež","Crna"],"sz":["S","M","L","XL"],"o":[],"img":["p34389-1.webp","p34389-2.webp"],"comp":"","t":"Embrace Shaper","k":"Majica za dojenje, blago oblikuje"},{"id":34377,"n":"„EASYFEED“ Majica za dojenje sa tankim bretelama","p":2390,"r":2390,"c":["doj","maj","trud","ves"],"col":["Bež","Crna"],"sz":["S","M","L","XL"],"o":[],"img":["p34377-1.webp","p34377-2.webp"],"comp":"","t":"EasyFeed","k":"Majica za dojenje, tanke bretele"},{"id":34372,"n":"„LIVEIN“ Majica za dojenje sa širokim bretelama","p":2590,"r":2590,"c":["doj","maj","trud","ves"],"col":["Crna"],"sz":["S","M","L","XL"],"o":[],"img":["p34372-1.webp","p34372-2.webp"],"comp":"","t":"LiveIn","k":"Majica za dojenje, široke bretele"},{"id":34349,"n":"„STAYCLOSE“ Brushalter za dojenje bez žice","p":2190,"r":2190,"c":["bs","doj","trud","ves"],"col":["Bela","Bež","Crna"],"sz":["100B","80B","85B","90B","95B"],"o":[],"img":["p34349-1.webp","p34349-2.webp"],"comp":"","t":"Stay Close","k":"Brushalter za dojenje bez žice"},{"id":34170,"n":"Tunika za dojenje „Lio“","p":6790,"r":6790,"c":["dan","doj","maj"],"col":[],"sz":["Uni Size"],"o":[],"img":["p34170-1.webp","p34170-2.webp"],"comp":"Sastav. Liocel 100%","t":"Lio","k":"Tunika za dojenje"},{"id":34060,"n":"Trudničke pantalone „Bliss“","p":7690,"r":7690,"c":["dan","set"],"col":["Crna","Golubije plava"],"sz":["ONE SIZE"],"o":[],"img":["p34060-1.webp","p34060-2.webp"],"comp":"Pamuk 100%","t":"Bliss","k":"Trudničke pantalone"},{"id":34021,"n":"Haljina za trudnice „SOFIA“","p":7790,"r":7790,"c":["halj"],"col":[],"sz":["S/M","L/XL"],"o":[],"img":["p34021-1.webp","p34021-2.webp"],"comp":"Poliester 95%, elastin 5%","t":"Sofia","k":"Haljina za trudnice"},{"id":33860,"n":"Tibba EasyNurse Nightdress","p":4890,"r":4890,"c":["bs","spav"],"col":[],"sz":["Uni Size"],"o":[],"img":["p33860-1.webp","p33860-2.webp"],"comp":"Viskoza 95% Elastin 5%","t":"EasyNurse","k":"Spavaćica za dojenje"},{"id":33856,"n":"Poklon vaučer","p":5000,"r":5000,"c":["pok"],"col":[],"sz":[],"o":[["Vaučer iznos",["Vaučer 10000","Vaučer 15000","Vaučer 5000"]]],"img":["p33856-1.webp","p33856-2.webp"],"comp":"","t":"Poklon vaučer","k":"5.000, 10.000 ili 15.000 RSD"},{"id":33715,"n":"Rebraste helanke za trudnice “Balance”","p":3290,"r":3290,"c":["hel","trud"],"col":["lesnik","Lila Light"],"sz":["S/M","L/XL"],"o":[],"img":["p33715-1.webp"],"comp":"Poliester 90% Elastin 10%","t":"Balance","k":"Rebraste helanke za trudnice"},{"id":33662,"n":"24/7 Motherhood Donji deo – trenerka/pantalone","p":4790,"r":4790,"c":["dan","pant","trud"],"col":["Crna","Melanž Siva"],"sz":["S","M","L","XL"],"o":[],"img":["p33662-1.webp","p33662-2.webp"],"comp":"Pamuk 65% Poliester 30% Elastin 5%","t":"24/7 Motherhood","k":"Pantalone, donji deo trenerke"},{"id":33607,"n":"24/7 Motherhood set","p":9790,"r":9790,"c":["dan","maj","pant","set","trud"],"col":["Crna"],"sz":["S","M","L","XL"],"o":[],"img":["p33607-1.webp","p33607-2.webp"],"comp":"Pamuk 65% Poliester 30% Elastin 5%","t":"24/7 Motherhood set","k":"Trenerka za trudnice"},{"id":33513,"n":"T-SHIRT COOL GRANDPARENTS","p":4590,"r":4590,"c":["maj","pok"],"col":[],"sz":["Uni Size"],"o":[],"img":["p33513-1.webp","p33513-2.webp"],"comp":"Pamuk 95% Elastin 5%","t":"Cool Grandparents","k":"Majica za bake i deke"},{"id":32466,"n":"Tibba tregerke za trudnice","p":7590,"r":7590,"c":["pant","trud"],"col":["Crna","Plavi Teksas"],"sz":["S/M","L/XL"],"o":[],"img":["p32466-1.webp","p32466-2.webp"],"comp":"Pamuk 98% Elastin 2%","t":"Tibba tregerke","k":"Tregerke za trudnice"},{"id":32072,"n":"Kombinezon za trudnice „Noa“","p":7190,"r":7190,"c":["set","trud"],"col":[],"sz":["ONE SIZE"],"o":[],"img":["p32072-1.webp","p32072-2.webp"],"comp":"100% Liocel (Tencel)","t":"Noa","k":"Kombinezon za trudnice"},{"id":32064,"n":"Haljina za dojenje „Wrap“","p":5890,"r":5890,"c":["halj"],"col":[],"sz":["S/M","L/XL"],"o":[],"img":["p32064-1.webp","p32064-2.webp"],"comp":"Viskoza 80% Poliester 20%","t":"Wrap","k":"Haljina za dojenje"},{"id":31294,"n":"„After and Forever“ zimske helanke (bez umetka za stomak)","p":2890,"r":2890,"c":["dan","hel","post","trud"],"col":[],"sz":["S","M","L","XL"],"o":[],"img":["p31294-1.webp","p31294-2.webp"],"comp":"Viskoza 68% Poliester 28% Elastin 4%","t":"After and Forever, zimske","k":"Helanke bez umetka za stomak"},{"id":31088,"n":"„After and Forever“ helanke (bez umetka za stomak)","p":2690,"r":2690,"c":["dan","hel","post","trud"],"col":[],"sz":["S","M","L","XL"],"o":[],"img":["p31088-1.webp","p31088-2.webp"],"comp":"Pamuk 95% Elastin 5%","t":"After and Forever","k":"Helanke bez umetka za stomak"},{"id":30852,"n":"DUOPACK Helanke za trudnice i All Day Bra","p":4390,"r":4390,"c":["set","trud"],"col":[],"sz":[],"o":[["Boja Helanki",["Crna","Siva","Teget"]],["Veličina Helanki",["L","M","S","XL"]],["All Day Bra Boja",["Camel","Crna","Siva"]],["Veličina All Day Bra",["L/XL","M/L","S/M"]]],"img":["p30852-1.webp","p30852-2.webp"],"comp":"","t":"Duopack helanke i All Day Bra","k":"Helanke za trudnice i brushalter"},{"id":30299,"n":"T-SHIRT COOL DADS","p":4590,"r":4590,"c":["maj","pok"],"col":[],"sz":["Uni Size"],"o":[],"img":["p30299-1.webp","p30299-2.webp"],"comp":"Pamuk 95% Elastin 5%","t":"Cool Dads","k":"Majica za tate"},{"id":29467,"n":"LONG NAVY DRESS","p":11890,"r":11890,"c":["dan","halj"],"col":[],"sz":["Uni Size"],"o":[],"img":["p29467-1.webp","p29467-2.webp"],"comp":"Lan 55% Pamuk 45%","t":"Long Navy Dress","k":"Haljina od lana i pamuka"},{"id":29461,"n":"STRIPED KIMONO","p":7690,"r":7690,"c":["dan"],"col":[],"sz":["Uni Size"],"o":[],"img":["p29461-1.webp","p29461-2.webp"],"comp":"Lan 100%","t":"Striped Kimono","k":"Laneni kimono"},{"id":29397,"n":"T-SHIRT COOL MOMS","p":4590,"r":4590,"c":["dan","maj","pok","trud"],"col":[],"sz":["Uni Size"],"o":[],"img":["p29397-1.webp"],"comp":"Pamuk 95% Elastin 5%","t":"Cool Moms","k":"Majica za mame"},{"id":28965,"n":"Duopack “All Day Bra” + Biciklističke za trudnice","p":4280,"r":4280,"c":["hel","set","trud"],"col":[],"sz":[],"o":[["Veličina All Day Bra",["L/XL","M/L","S/M"]],["All Day Bra Boja",["Camel","Crna","Siva"]],["Veličina Biciklističke",["L","M","S","XL"]],["Biciklističke Boja",["Crna","Siva","Teget"]]],"img":["p28965-1.webp"],"comp":"All day bra: Modal 47% Pamuk 47% Elastin 6% Biciklisticke: P","t":"Duopack biciklističke i All Day Bra","k":"Biciklističke za trudnice i brushalter"},{"id":28838,"n":"Baby Doll za trudnice","p":4190,"r":4190,"c":["set","spav","trud"],"col":[],"sz":["S/M","L/XL"],"o":[],"img":["p28838-1.webp","p28838-2.webp"],"comp":"Viskoza 92% Elastin 8%","t":"Baby Doll","k":"Komplet za spavanje, za trudnice"},{"id":26727,"n":"Haljina za trudnice “Kate”","p":6790,"r":6790,"c":["halj"],"col":["Light olive"],"sz":["S/M","L/XL"],"o":[],"img":["p26727-1.webp","p26727-2.webp"],"comp":"47% modal 47% cotton 6% elastin","t":"Kate","k":"Haljina za trudnice"},{"id":26442,"n":"„All Day Bra“ DUO PACK","p":3980,"r":3980,"c":["bs","doj","set","trud","ves"],"col":[],"sz":["S/M","M/L","L/XL"],"o":[["All Day Bra Boja",["Camel","Crna","Siva"]],["All Day Bra Boja",["Camel","Crna","Siva"]]],"img":["p26442-1.webp","p26442-2.webp"],"comp":"Pamuk 47% Modal 47% Elastin 6%","t":"All Day Bra duo pack","k":"Dva brushaltera bez žice"},{"id":26422,"n":"All Day Bra","p":2190,"r":2190,"c":["bs","doj","trud","ves"],"col":["Crna","Kamel","Svetlo siva"],"sz":["S/M","M/L","L/XL"],"o":[],"img":["p26422-1.webp","p26422-2.webp"],"comp":"Pamuk 47% Modal 47% Elastin 6%","t":"All Day Bra","k":"Brushalter bez žice"},{"id":26208,"n":"Spavaćica za dojenje kratak rukav","p":4190,"r":4190,"c":["spav"],"col":["Baby roze","Bela"],"sz":["S/M","L/XL"],"o":[],"img":["p26208-1.webp","p26208-2.webp"],"comp":"Pamuk 95% Elastin 5%","t":"Spavaćica za dojenje","k":"Kratak rukav"},{"id":25204,"n":"DUO PACK biciklističke za trudnice","p":4490,"r":4980,"c":["hel","sale","set","trud"],"col":[],"sz":["S","M","L","XL"],"o":[["Biciklističke Boja",["Crna","Siva","Teget"]],["Biciklističke Boja",["Crna","Siva","Teget"]]],"img":["p25204-1.webp","p25204-2.webp"],"comp":"Pamuk 95% Elastin 5%","t":"Biciklističke duo pack","k":"Dva para, za trudnice"},{"id":24618,"n":"Haljina za trudnice “Fiorella”","p":4590,"r":4590,"c":["dan","halj"],"col":["Crna","Koralna"],"sz":["S/M","L/XL"],"o":[],"img":["p24618-1.webp","p24618-2.webp"],"comp":"Modal 47% Pamuk 47% Elastin 6%","t":"Fiorella","k":"Haljina za trudnice"},{"id":24436,"n":"Tibba biciklističke za trudnice","p":2490,"r":2490,"c":["hel","trud"],"col":["Cream latte","Crna","Siva","Teget"],"sz":["S","M","L","XL"],"o":[],"img":["p24436-1.webp","p24436-2.webp"],"comp":"Pamuk 95% Elastin 5%","t":"Tibba biciklističke","k":"Biciklističke za trudnice"},{"id":24276,"n":"“Crop top” letnji duks za trudnice","p":4090,"r":4090,"c":["dan","maj","trud"],"col":["Braon","Golubije plava"],"sz":["S/M","L/XL"],"o":[],"img":["p24276-1.webp","p24276-2.webp"],"comp":"Modal 47% Pamuk 47% Elastin 6%","t":"Crop top duks","k":"Letnji duks za trudnice"},{"id":23494,"n":"3 PACK Helanke za trudnice","p":6890,"r":8070,"c":["bs","hel","sale","set","trud"],"col":[],"sz":["S","M","L","XL"],"o":[],"img":["p23494-1.webp","p23494-2.webp"],"comp":"Pamuk 95% Elastin 5%","t":"3 PACK helanke","k":"Crne, sive i teget, za trudnice"},{"id":17505,"n":"Spavaćica „Maya“","p":4490,"r":4490,"c":["bs","spav"],"col":[],"sz":[],"o":[],"img":["p17505-1.webp","p17505-2.webp"],"comp":"Viskoza 100%","t":"Maya","k":"Spavaćica"},{"id":11860,"n":"Farmerke za trudnice „Misha“","p":6390,"r":6390,"c":["dan","pant","trud"],"col":["Svetlo Plava"],"sz":["XS","S","M","L","XL","XXL"],"o":[],"img":["p11860-1.webp","p11860-2.webp"],"comp":"98% Pamuk 2% Likra","t":"Misha","k":"Farmerke za trudnice"},{"id":11570,"n":"Majica za dojenje „Dana“","p":2690,"r":2690,"c":["doj","maj"],"col":["Bela"],"sz":["S","M","L","XL"],"o":[],"img":["p11570-1.webp","p11570-2.webp"],"comp":"Viskoza 95% Elastin 5%","t":"Dana","k":"Majica za dojenje"},{"id":10550,"n":"DUOPACK – majice dugih rukava","p":5090,"r":5090,"c":["maj","set","trud"],"col":["Bela","Crna"],"sz":["S","M","L","XL"],"o":[],"img":["p10550-1.webp","p10550-2.webp"],"comp":"Pamuk 95% Elastin 5%","t":"Duopack majice, dug rukav","k":"Dve majice za trudnice"},{"id":10542,"n":"DUOPACK – majice kratkih rukava","p":4490,"r":4490,"c":["maj","set","trud"],"col":["Bela","Crna"],"sz":["S","M","L","XL"],"o":[],"img":["p10542-1.webp","p10542-2.webp"],"comp":"Pamuk 95% Elastin 5%","t":"Duopack majice, kratak rukav","k":"Dve majice za trudnice"},{"id":9638,"n":"Trenerka za trudnice „Mammy“","p":4490,"r":4490,"c":["pant","trud"],"col":["Siva"],"sz":["S","M","L","XL"],"o":[],"img":["p9638-1.webp","p9638-2.webp"],"comp":"Pamuk 77% Polyester 16% Elastin 7%","t":"Mammy","k":"Trenerka za trudnice"},{"id":9534,"n":"Helanke za trudnice – zimske","p":3190,"r":3190,"c":["bs","hel","trud"],"col":["Crna","Dark brown"],"sz":["S","M","L","XL","XXL"],"o":[],"img":["p9534-1.webp","p9534-2.webp"],"comp":"Viskoza 68% Poliester 28% Elastin 4%","t":"Zimske helanke","k":"Helanke za trudnice"},{"id":1381,"n":"Basic majica za dojenje – dug rukav","p":2890,"r":2890,"c":["doj","maj"],"col":["Bela","Crna"],"sz":["S","M","L","XL"],"o":[],"img":["p1381-1.webp","p1381-2.webp"],"comp":"Pamuk 95% Elastin 5%","t":"Basic majica, dug rukav","k":"Majica za dojenje"},{"id":810,"n":"Basic majica za dojenje","p":2690,"r":2690,"c":["doj","maj"],"col":["Bela","Bež","Crna","Mint","Roze"],"sz":["S","M","L","XL"],"o":[],"img":["p810-1.webp","p810-2.webp"],"comp":"Pamuk 95% Elastin 5%","t":"Basic majica za dojenje","k":"Kratak rukav"},{"id":327,"n":"Helanke za trudnice","p":2690,"r":2690,"c":["bs","hel","trud"],"col":["Braon","Cream latte","Crna","Siva","Teget"],"sz":["S","M","L","XL","XXL"],"o":[],"img":["p327-1.webp","p327-2.webp"],"comp":"Pamuk 95% Elastin 5%","t":"Helanke za trudnice","k":"Dubok umetak za stomak"}];
+const PDP=false;
+const P={};CATALOG.forEach(p=>P[p.id]=p);
+const SHIP=451,FREE=10000,LSZ=['XS','S','M','L','XL','XXL'];
+const SW={'Crna':'#1f1f1f','Siva':'#8d8d8f','Teget':'#26304a','Cream latte':'#e3d6cf','Braon':'#6b4a3a','Bela':'#ffffff','Bež':'#e6d3bd','Off white':'#f3efe6','Tamno braon':'#4a3328','burgundy':'#6e1f2c','Plavi Teksas':'#4a6489','Crni Teksas':'#2a2a2e','Caffe Latte':'#b89a80','Žuta':'#e8c766','Golubije plava':'#8fa3bf','Lila Light':'#cdbfe0','lesnik':'#a88466','Kamel':'#b98a5e','Camel':'#b98a5e','Svetlo siva':'#cfcfd1','Melanž Siva':'#a3a3a5','Dark brown':'#4a3328','Koralna':'#f07a6a','Mint':'#bfe3d0','Roze':'#f2c4cc','Baby roze':'#f6d5da','Light olive':'#a9ab7f','Svetlo Plava':'#9fb8d4','Crvena':'#b3262e'};
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const fmt=n=>n.toLocaleString('de-DE')+'\u00a0RSD';
+const esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+const ls={get(k,d){try{const v=localStorage.getItem(k);return v===null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const ACC=s=>s.toLowerCase().replace(/^boja/,'boju').replace(/^veličina/,'veličinu');
+const plus='<svg aria-hidden="true"><use href="#plus"/></svg>';
+const img1=p=>'img/'+p.img[0];
+const pl=n=>n%10===1&&n%100!==11?'komad':'komada';
+const bySize=a=>a.slice().sort((x,y)=>{const i=s=>LSZ.indexOf(s.split('/')[0]);return i(x)-i(y)});
+
+/* ---------- pebble: the logo's own outline, measured as 20 radii, so it can morph ---------- */
+const N=20,TH=[...Array(N)].map((_,i)=>-Math.PI+i*2*Math.PI/N);
+const LOGO=[0.981, 0.939, 0.933, 0.958, 0.984, 0.965, 0.933, 0.925, 0.945, 0.982, 1.0, 0.999, 1.009, 1.019, 1.005, 0.963, 0.951, 0.978, 1.025, 1.037];
+const g=(a,c,w)=>{let d=Math.atan2(Math.sin(a-c),Math.cos(a-c));return Math.exp(-(d*d)/(w*w))};
+const SHAPES={logo:LOGO,
+ trud:TH.map(a=>.8+.24*g(a,.3,.95)+.07*g(a,-2.2,.7)),          // round, belly forward
+ doj:TH.map(a=>.88+.1*Math.cos(2*(a-2.45))+.05*g(a,-1.2,.6)),   // leaning in
+ posle:TH.map(a=>.84+.13*Math.cos(2*(a-1.65))+.05*g(a,1.4,.8))}; // the tall sign above the shop door
+function pathOf(r){const q=r.map((v,i)=>[v*Math.cos(TH[i]),v*Math.sin(TH[i])]),X=q.map(a=>a[0]),Y=q.map(a=>a[1]);
+ const x0=Math.min(...X),x1=Math.max(...X),y0=Math.min(...Y),y1=Math.max(...Y),s=.985/Math.max(x1-x0,y1-y0),cx=(x0+x1)/2,cy=(y0+y1)/2;
+ const p=q.map(([x,y])=>[.5+(x-cx)*s,.5+(y-cy)*s]),f=n=>n.toFixed(4);let d='M'+f(p[0][0])+' '+f(p[0][1]);
+ for(let i=0;i<N;i++){const a=p[(i-1+N)%N],b=p[i],c=p[(i+1)%N],e=p[(i+2)%N];d+=`C${f(b[0]+(c[0]-a[0])/6)} ${f(b[1]+(c[1]-a[1])/6)} ${f(c[0]-(e[0]-b[0])/6)} ${f(c[1]-(e[1]-b[1])/6)} ${f(c[0])} ${f(c[1])}`}
+ return d+'Z'}
+function pebble(clip,host,start){const el=$(clip+' path');let cur=start.slice(),to=start,vis=true,last=0;el.setAttribute('d',pathOf(cur));
+ new IntersectionObserver(e=>{vis=e[0].isIntersecting}).observe(host);
+ if(!calm)requestAnimationFrame(function step(t){requestAnimationFrame(step);if(!vis||t-last<30)return;last=t;
+  cur=cur.map((v,i)=>v+(to[i]-v)*.13);el.setAttribute('d',pathOf(cur.map((v,i)=>v*(1+.013*Math.sin(t/1100+i*.95)))))});
+ return s=>{to=s;if(calm)el.setAttribute('d',pathOf(s))}}
+
+const vio=new IntersectionObserver(es=>es.forEach(({target:v,isIntersecting:i})=>{if(i&&!calm){if(!v.src)v.src=v.dataset.src;v.play().catch(()=>{})}else v.pause()}),{threshold:.15});
+
+/* ---------- cart ---------- */
+let cart=ls.get('tibba-cart',[]);cart=Array.isArray(cart)?cart.filter(c=>P[c.id]&&c.price):[];
+let mySize=ls.get('tibba-size','');if(!LSZ.includes(mySize))mySize='';
+const save=()=>ls.set('tibba-cart',cart);
+const sub=()=>cart.reduce((s,c)=>s+c.price*c.q,0),ship=()=>sub()>=FREE?0:SHIP;
+function toast(t,act,fn){const e=$('#toast');e.innerHTML=`<span>${esc(t)}</span>`+(act?`<button type="button">${act}</button>`:'');if(act)e.querySelector('button').onclick=()=>{e.hidePopover();fn()};
+ if(e.matches(':popover-open'))e.hidePopover();
+ // everything outside an open modal is inert, so the toast (and its undo button) moves into it
+ (document.querySelector('dialog[open]')||document.body).append(e);e.showPopover();clearTimeout(toast.t);toast.t=setTimeout(()=>e.matches(':popover-open')&&e.hidePopover(),act?5200:2600)}
+function count(){const n=cart.reduce((s,c)=>s+c.q,0),e=$('#cnt');if(e.textContent!==String(n||'')){e.textContent=n||'';e.classList.remove('pop');void e.offsetWidth;e.classList.add('pop')}}
+function add(it){const x=cart.find(c=>c.id===it.id&&c.v===it.v&&c.n===it.n&&!c.bump);x?x.q+=it.q:cart.push(it);save();count()}
+const fsBar=()=>{const l=FREE-sub();return l<=0?'<div class="fs"><b>Dostava je besplatna.</b><div class="tr"><i style="width:100%"></i></div></div>':`<div class="fs">Još <b>${fmt(l)}</b> do besplatne dostave<div class="tr"><i style="width:${sub()/FREE*100}%"></i></div></div>`};
+/* order bump: Cuddle Bump gaćice, real price */
+const BUMP={id:34405,price:790,col:['Crna','Bež','Bela'],sz:['S','M','L','XL']};
+const bumped=()=>cart.find(c=>c.bump);
+function bumpSize(){const b=bumped();if(b)return b.sz;const c=v=>v==='XXL'?'XL':v==='XS'?'S':v;for(const x of cart){const m=/Veličina: (XS|S|M|L|XL|XXL)(?![\/\w])/.exec(x.v||'');if(m)return c(m[1])}return mySize?c(mySize):'M'}
+function bumpHTML(){if(cart.some(c=>c.id===BUMP.id&&!c.bump))return'';const b=bumped(),col=b?b.col:'Crna',sz=bumpSize(),o=(a,v)=>a.map(x=>`<option${x===v?' selected':''}>${x}</option>`).join('');
+ return `<div class="bump"><label><input type="checkbox" ${b?'checked':''}><img src="img/p34405-1.webp" alt=""><span><b>Dodaj Cuddle Bump gaćice, ${fmt(BUMP.price)}</b>Dubok, mekan pojas koji prati stomak bez stezanja. Pamuk i modal.</span></label><div class="s2"><select aria-label="Boja gaćica">${o(BUMP.col,col)}</select><select aria-label="Veličina gaćica">${o(BUMP.sz,sz)}</select></div></div>`}
+document.addEventListener('change',e=>{const b=e.target.closest('.bump');if(!b)return;const on=b.querySelector('input'),[c,s]=[...b.querySelectorAll('select')].map(x=>x.value);if(e.target.matches('select'))on.checked=true;
+ cart=cart.filter(x=>!x.bump);if(on.checked)cart.push({id:BUMP.id,n:'Cuddle Bump gaćice',v:'Boja: '+c+' · Veličina: '+s,q:1,img:'img/p34405-1.webp',price:BUMP.price,bump:1,col:c,sz:s});save();count();if($('#co').open)sum();else drawCart()});
+const totals=()=>{const s=ship();return `<div class="tt"><span>Proizvodi</span><span>${fmt(sub())}</span></div><div class="tt"><span>Dostava GLS, pouzećem</span><span>${s?fmt(s):'besplatno'}</span></div><div class="tt bg"><span>Ukupno</span><span>${fmt(sub()+s)}</span></div>`};
+const sheet=$('#sheet');
+const pickRow=(id,note)=>{const p=P[id];return `<button class="pick" type="button" data-p="${id}"><img src="${img1(p)}" alt="" loading="lazy"><span><b>${esc(p.t)}</b><small>${esc(note||p.k)}</small><em>${id===33856?'od ':''}${fmt(p.p)}</em></span><span class="snap">${plus}</span></button>`};
+function drawCart(title){sheet.classList.remove('pk1');$('#shT').textContent=title||'Tvoja korpa';
+ if(!cart.length){$('#db').innerHTML='<p style="margin-bottom:14px">Još je prazna. Ovo su neki od bestselera:</p>'+[327,26422,35694,35180].map(i=>pickRow(i)).join('');$('#df').innerHTML='<button class="btn w" type="button" data-shop>Pogledaj celu prodavnicu</button>';return}
+ $('#db').innerHTML=fsBar()+cart.map((c,i)=>`<div class="ln"><img src="${esc(c.img)}" alt=""><div><b>${esc(c.n)}</b>${c.v?`<small>${esc(c.v)}</small>`:''}<div class="ct"><span class="qt"><button type="button" data-d="-1" data-i="${i}" aria-label="Manje">&minus;</button><span>${c.q}</span><button type="button" data-d="1" data-i="${i}" aria-label="Više">+</button></span><button class="rm" type="button" data-rm="${i}">Ukloni</button></div></div><span class="pp">${fmt(c.price*c.q)}</span></div>`).join('')+bumpHTML();
+ $('#df').innerHTML=totals()+'<button class="btn buy w" type="button" id="toCo">Nastavi na porudžbinu</button>'}
+function openCart(t){drawCart(t);if(!sheet.open)sheet.showModal();$('#db').scrollTop=0}
+$('#openCart').onclick=()=>openCart();
+function removeAt(i){const c=cart.splice(i,1)[0];save();count();drawCart();toast('Uklonjeno: '+c.n,'Vrati',()=>{cart.splice(i,0,c);save();count();if(sheet.open)drawCart()})}
+
+/* ---------- choose colour and size ---------- */
+let pk=null;
+function groups(p){const r=[];if(p.col.length)r.push(['Boja',p.col,1]);if(p.sz.length)r.push(['Veličina',bySize(p.sz)]);const seen={};
+ p.o.forEach(([n,t])=>{seen[n]=(seen[n]||0)+1;const many=p.o.filter(x=>x[0]===n).length>1;r.push([many?`${n} (${seen[n]}. komad)`:n,/Vaučer/.test(n)?t.slice().sort((a,b)=>num(a)-num(b)):/Velič/.test(n)?bySize(t):t,/Boja/.test(n)?1:0])});return r}
+const num=s=>+String(s).replace(/\D/g,'');
+const fits=(s,m)=>s.split('/').includes(m);
+function openPick(id,size){const p=P[id];if(!p)return;pk={p,g:groups(p),sel:{}};
+ pk.g.forEach(([n,t,c])=>{if(t.length===1)pk.sel[n]=t[0];else if(!c&&/Velič/.test(n)){const w=size||mySize,m=t.filter(x=>x===w||fits(x,w));if(m.length===1)pk.sel[n]=m[0]}});
+ drawPick(1);if(!sheet.open)sheet.showModal();$('#db').scrollTop=0}
+const pkPrice=()=>{const v=pk.sel['Vaučer iznos'];return v?num(v):pk.p.p};
+const swBtn=(c,on,at)=>`<button type="button" class="sw" style="--c:${SW[c]||'#ccc'}" ${at} aria-pressed="${on}" aria-label="${esc(c)}" title="${esc(c)}"></button>`;
+const groupHTML=(sel,g,at)=>g.map(([n,t,c],i)=>`<div class="og" data-og="${i}"><div class="h"><span>${esc(n)}: <b>${esc(sel[n]||'izaberi')}</b></span></div><div class="${c?'sws':'szs'}">${t.map(x=>c?swBtn(x,sel[n]===x,`data-${at}="${i}" data-v="${esc(x)}"`):`<button type="button" class="sz" data-${at}="${i}" data-v="${esc(x)}" aria-pressed="${sel[n]===x}">${/Vaučer/.test(x)?fmt(num(x)):esc(x)}</button>`).join('')}</div></div>`).join('');
+function drawPick(full){const p=pk.p,miss=pk.g.filter(([n])=>!pk.sel[n]);sheet.classList.add('pk1');
+ if(full){$('#shT').textContent='';$('#db').innerHTML=`<div class="ph" tabindex="0" aria-label="Fotografije">${p.img.map((x,i)=>`<img src="img/${x}" alt="${i?'':esc(p.t)}">`).join('')}</div><div class="pk"><div><h2>${esc(p.t)}</h2><p style="color:var(--mut)">${esc(p.k)}</p><p class="pr" id="pkp"></p></div><div id="pkg" style="display:grid;gap:22px"></div><p class="fine">${p.comp?'Sastav: '+esc(p.comp.replace(/^Sastav\.\s*/,''))+'. ':''}${p.sz.length>1?'Nisi sigurna oko veličine? Bira se prema visini, težini i mesecu trudnoće. <a href="https://www.instagram.com/tibba.clothes/" target="_blank" rel="noopener">Pitaj nas</a>':''}</p></div>`}
+ $('#pkp').innerHTML=fmt(pkPrice())+(p.r>p.p?` <s>${fmt(p.r)}</s>`:'');$('#pkg').innerHTML=groupHTML(pk.sel,pk.g,'pg');
+ $('#df').innerHTML=`<button class="btn buy w" type="button" id="pkAdd">${miss.length?'Izaberi '+miss.slice(0,2).map(([n])=>ACC(n)).join(' i '):'Dodaj u korpu · '+fmt(pkPrice())}</button>`}
+const itemOf=(p,g,sel,price)=>({id:p.id,n:p.t,v:g.map(([n])=>n+': '+sel[n]).join(' · '),q:1,img:img1(p),price});
+function learn(s){if(!mySize&&LSZ.includes(s)){mySize=s;ls.set('tibba-size',s)}}
+sheet.addEventListener('click',e=>{if(e.target===sheet||e.target.closest('[data-x]')){sheet.close();return}
+ const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+ if(d.d){const c=cart[+d.i];if(c.q+ +d.d<1)return removeAt(+d.i);c.q+=+d.d;save();count();drawCart()}
+ else if(d.rm)removeAt(+d.rm);
+ else if(d.pg){pk.sel[pk.g[+d.pg][0]]=d.v;const i=d.pg,v=d.v;drawPick();[...$$('#pkg [data-pg]')].find(x=>x.dataset.pg===i&&x.dataset.v===v)?.focus({preventScroll:true})}
+ else if(b.id==='pkAdd'){const m=pk.g.findIndex(([n])=>!pk.sel[n]);if(m>=0){nudge($(`#pkg [data-og="${m}"]`));return}learn(pk.sel['Veličina']);add(itemOf(pk.p,pk.g,pk.sel,pkPrice()));openCart('Dodato u korpu')}
+ else if('shop' in d){if(PDP)location.href='v2.html#prodavnica';else{sheet.close();$('#prodavnica').scrollIntoView()}}
+ else if(b.id==='toCo')openCo()});
+function nudge(el){el.scrollIntoView({block:'nearest'});el.classList.remove('need');void el.offsetWidth;el.classList.add('need')}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-p]');if(b){const id=+b.dataset.p;if(id===327||id===23494){if(PDP){if(sheet.open)sheet.close();setTier(id===23494?2:ti===2?1:ti);scrollTo({top:0})}else location.href='helanke-v2.html'+(id===23494?'#3pack':'');return}openPick(id);return}
+ const q=e.target.closest('[data-q]');if(q){const p=P[+q.dataset.q],g=groups(p);if(g.some(([n,t])=>n!=='Veličina'&&t.length>1)){openPick(p.id,q.dataset.s);return}learn(q.dataset.s);add(itemOf(p,g,{...Object.fromEntries(g.map(([n,t])=>[n,t[0]])),'Veličina':q.dataset.s},p.p));toast(`Dodato: ${p.t}, ${q.dataset.s}`,'Otvori korpu',()=>openCart());return}});
+
+
+/* ---------- leggings: the section takes the colour you pick ---------- */
+// 2 para = 4.990 RSD is our proposal (ESTIMATE in brief.md); 1 par and 3 PACK are tibba.rs prices.
+const TIERS=[{n:1,price:2690,full:2690,l:'1 par',s:'Jedna boja'},{n:2,price:4990,full:5380,l:'2 para',s:'Dve boje po izboru',r:'Preporučeno'},{n:3,price:6890,full:8070,l:'3 PACK',s:'Crne, sive i teget',r:'Najveća ušteda'}];
+const LC={'Crna':['#a9acab','crna'],'Siva':['#dadcd9','siva'],'Teget':['#a7b7d6','teget'],'Cream latte':['#c6a999','cream'],'Braon':['#a98872','crna']},LS=['S','M','L','XL','XXL'];
+const Q=new URLSearchParams(location.search).get('boja');
+let legHook=()=>{},ti=location.hash==='#3pack'?2:1,lc=LC[Q]?[Q,Q==='Siva'?'Crna':'Siva']:['Crna','Siva'],sl=0,lsz=LS.includes(mySize)?mySize:'',packView='Crna';
+if($('#fig'))$('#fig').innerHTML=[['crna','crnim'],['siva','sivim'],['teget','teget'],['cream','cream latte']].map(([f,a])=>`<img data-f="${f}" src="img/v2/hel-${f}.webp" alt="Trudnica u ${a} helankama" loading="lazy">`).join('');
+function setTier(i){ti=i;if(ti===0)sl=0;if(ti===2&&lsz==='XXL')lsz='';drawLeg()}
+function drawLeg(){const t=TIERS[ti],pack=ti===2,view=pack?packView:lc[sl];
+ $('[data-field]').style.setProperty('--f',LC[view][0]);$$('#fig img').forEach(i=>{const o=i.dataset.f===LC[view][1];i.classList.toggle('on',o);i.setAttribute('aria-hidden',!o)});
+ $('#tiers').innerHTML=TIERS.map((x,i)=>{const s=x.full-x.price;return `<button type="button" class="tier" role="radio" aria-checked="${i===ti}" data-i="${i}"><span class="d"></span><b>${x.l}</b>${s?`<s>${fmt(x.full)}</s>`:`<strong>${fmt(x.price)}</strong>`}<small>${x.s}</small>${s?`<strong>${fmt(x.price)}</strong><span class="sv">Ušteda ${fmt(s)}</span><span class="rb">${x.r}</span>`:''}</button>`}).join('');
+ const cols=pack?['Crna','Siva','Teget']:Object.keys(LC);
+ $('#lcol').innerHTML=(ti===1?`<div class="slots" role="group" aria-label="Koji par biraš">${[0,1].map(i=>`<button type="button" data-sl="${i}" aria-pressed="${sl===i}"><i style="--c:${SW[lc[i]]}"></i>${i+1}. par: ${lc[i]}</button>`).join('')}</div>`:`<div class="h"><span>${pack?PDP?'U paketu: <b>crna, siva i teget</b>':`U paketu su sve tri. Na slici: <b>${view}</b>`:`Boja: <b>${view}</b>`}</span></div>`)+`<div class="sws">${cols.map(c=>pack&&PDP?`<span class="sw" style="--c:${SW[c]}" title="${c}"></span>`:swBtn(c,c===view,`data-c="${c}"`)).join('')}</div>`;
+ $('#lsz').innerHTML=`<div class="h"><span>Veličina: <b>${lsz||'izaberi'}</b></span></div><div class="szs">${LS.map(s=>`<button type="button" class="sz" data-s="${s}" aria-pressed="${s===lsz}"${pack&&s==='XXL'?' disabled title="3 PACK je u veličinama S do XL"':''}>${s}</button>`).join('')}</div>`;
+ $('#ladd').textContent=lsz?`Dodaj u korpu · ${fmt(t.price)}`:'Izaberi veličinu';
+ $('#lnote').textContent=!pack&&view==='Braon'?'Braon još nemamo na fotografiji, na slici su crne.':pack?'3 PACK je u veličinama S do XL.':'';$('#lnote').hidden=!$('#lnote').textContent;
+ if($('#lmore'))$('#lmore').href='helanke-v2.html'+(pack?'#3pack':'?boja='+encodeURIComponent(view));legHook(view,pack,t)}
+const refocus=(root,sel)=>$(root+' '+sel)?.focus({preventScroll:true});
+$('#tiers').onclick=e=>{const b=e.target.closest('.tier');if(b){setTier(+b.dataset.i);refocus('#tiers',`[data-i="${ti}"]`)}};
+const onCol=root=>e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.sl){sl=+b.dataset.sl;drawLeg();refocus(root,`[data-sl="${sl}"]`)}else{const c=b.dataset.c;if(ti===2)packView=c;else lc[sl]=c;drawLeg();refocus(root,`[data-c="${c}"]`)}};
+$('#lcol').onclick=onCol('#lcol');
+$('#lsz').onclick=e=>{const b=e.target.closest('[data-s]');if(!b)return;lsz=b.dataset.s;learn(lsz);drawLeg();refocus('#lsz',`[data-s="${lsz}"]`)};
+function addLeg(){if(!lsz){nudge($('#lsz'));return}const t=TIERS[ti],im={'Crna':3,'Siva':2,'Teget':1,'Cream latte':16,'Braon':1};
+ if(ti===2)add({id:23494,n:'3 PACK helanke za trudnice',v:'Crna, siva, teget · Veličina: '+lsz,q:1,img:'img/p23494-1.webp',price:t.price});
+ else{const c=lc.slice(0,t.n);add({id:327,n:t.n===1?'Helanke za trudnice':'Helanke za trudnice, 2 para',v:(t.n===1?'Boja: ':'Boje: ')+c.join(' + ')+' · Veličina: '+lsz,q:1,img:`img/p327-${im[c[0]]}.webp`,price:t.price})}
+ openCart('Dodato u korpu')}
+$('#ladd').onclick=addLeg;
+drawLeg();
+
+
+pebble('#cpHero',$('#hv'),LOGO);
+const morph=pebble('#cpStage',$('#spc'),SHAPES.trud);
+
+/* ---------- hang tag: a small pendulum, pushed by the pointer and by scrolling ---------- */
+{const tag=$('#tag');let th=calm?0:.42,v=0,on=true,py=scrollY,run=false;
+ const step=()=>{v+=-.018*th-.028*v;th+=v;tag.style.transform=`rotate(${th}rad)`;if(on&&(Math.abs(th)>.0008||Math.abs(v)>.0008))requestAnimationFrame(step);else run=false};
+ const kick=d=>{if(calm)return;v+=Math.max(-.05,Math.min(.05,d));if(!run){run=true;requestAnimationFrame(step)}};
+ new IntersectionObserver(e=>{on=e[0].isIntersecting}).observe(tag);
+ tag.addEventListener('pointermove',e=>kick(-e.movementX*.0012));
+ addEventListener('scroll',()=>{if(on)kick((scrollY-py)*.0005);py=scrollY},{passive:true});kick(0.0001)}
+
+/* ---------- videos ---------- */
+const hv=$('#heroVid'),hole=$('#hole');
+const hp=o=>{hole.classList.toggle('off',!o);hole.setAttribute('aria-label',o?'Pauziraj video':'Pusti video');o?hv.play().catch(()=>{}):hv.pause()};
+hole.onclick=()=>hp(hv.paused);if(calm){hv.removeAttribute('autoplay');hp(false)}
+/* ---------- stage picker ---------- */
+const STAGES={trud:{n:'Trudnoća',za:'trudnoću',say:'Komadi koji rastu sa tobom.',img:'img/p327-12.webp',alt:'Trudnica u crnim helankama sedi, ruke na stomaku',ids:[327,35694,35180,34405],f:p=>p.c.includes('trud')},
+ doj:{n:'Dojenje',za:'dojenje',say:'Jednostavno dojenje. Bez odricanja od stila.',img:'img/p1381-1.webp',alt:'Mama doji bebu u beloj majici za dojenje',ids:[34349,26422,1381,34377],f:p=>p.c.includes('doj')},
+ posle:{n:'Posle',za:'posle trudnoće',say:'Komadi koje nećeš spakovati kada trudnoća prođe.',img:'img/v2/ulica.webp',alt:'Žena u crnim pantalonama i sakou na ulici u Beogradu',ids:[36213,31088,35694,35217],f:p=>p.c.includes('post')||p.c.includes('dan')}};
+let stage=ls.get('tibba-stage','trud');if(!STAGES[stage])stage='trud';
+$('#spc').innerHTML=Object.entries(STAGES).map(([k,s])=>`<img data-k="${k}" src="${s.img}" alt="${s.alt}">`).join('');
+$('#tabs').innerHTML=Object.entries(STAGES).map(([k,s])=>`<button type="button" role="tab" data-k="${k}" aria-controls="stg">${s.n}</button>`).join('');
+function setStage(k){stage=k;const s=STAGES[k];$$('#tabs button').forEach(b=>{const o=b.dataset.k===k;b.setAttribute('aria-selected',o);b.tabIndex=o?0:-1});
+ $$('#spc img').forEach(i=>{const o=i.dataset.k===k;i.classList.toggle('on',o);i.setAttribute('aria-hidden',!o)});morph(SHAPES[k]);$('#say').textContent=s.say;
+ $('#stg').innerHTML=s.ids.map(i=>pickRow(i)).join('')+`<button class="lnk all" type="button" data-go="${k}">Pogledaj sve za ${s.za} (${CATALOG.filter(s.f).length})</button>`}
+$('#tabs').onclick=e=>{const b=e.target.closest('button');if(b){setStage(b.dataset.k);ls.set('tibba-stage',stage)}};
+$('#tabs').onkeydown=e=>{const K=Object.keys(STAGES),d={ArrowDown:1,ArrowRight:1,ArrowUp:-1,ArrowLeft:-1}[e.key];if(!d)return;e.preventDefault();setStage(K[(K.indexOf(stage)+d+K.length)%K.length]);ls.set('tibba-stage',stage);$('#tabs [aria-selected=true]').focus()};
+setStage(stage);
+
+/* ---------- customer clips: "Vaši utisci" highlight and collab reels (brief.md). First names as published. ---------- */
+const UGC=[['tamara','Tamara','Cool Moms majica','p',29397],['jelena','Jelena','Helanke Balance','p',33715],['kristina','Kristina','Pantalone za trudnice','go','pant'],['teodora-set','Teodora','Set za trudnice'],['aleksandra','Aleksandra','Haljina','go','halj'],['tea','Tea','Majica za dojenje','go','doj'],['teodora-paket','Teodora','Tibba paket'],['kristina-farmerke','Kristina','Farmerke','go','pant']];
+const uc=([k,n,p,a,v],dup)=>{const T=a?'button':'div';return `<${T} class="uc"${a?` type="button" data-${a}="${v}"`:''}${dup?' aria-hidden="true" tabindex="-1"':''}><video muted loop playsinline preload="none" poster="img/ugc/${k}.webp" data-src="img/ugc/${k}.mp4"></video><div class="lb"><b>${n}</b><span>${p}</span></div></${T}>`};
+$('#mqt').innerHTML=UGC.map(x=>uc(x)).join('')+UGC.map(x=>uc(x,1)).join('');
+$('#mqs').onclick=e=>{const s=$('#mq').classList.toggle('stop');e.target.setAttribute('aria-pressed',s);e.target.textContent=s?'Pokreni traku':'Zaustavi traku'};
+$$('video[data-src]').forEach(v=>vio.observe(v));
+
+/* ---------- catalogue ---------- */
+const TYPES={bs:'Bestseleri',hel:'Helanke',pant:'Pantalone i farmerke',halj:'Haljine',maj:'Majice i duksevi',ves:'Donji veš',spav:'Spavaćice',set:'Setovi',pok:'Pokloni'};
+const BIG={36210:['form','Trudnica u bež Cotton Form setu'],36213:['knit-stoji','Trudnica u Cotton Edit kardiganu']};
+const lead=[36210,327,35694,35180,26422,35193,34349,33860,17505,36213],ORDER=[...lead.map(i=>P[i]),...CATALOG.filter(p=>p.c.includes('bs')&&!lead.includes(p.id)),...CATALOG.filter(p=>!p.c.includes('bs')&&!lead.includes(p.id))];
+// F.size filters the list and is only ever set by hand; mySize is remembered and just preselects
+let F={stage:'',type:'',q:'',size:''},shown=0;
+const norm=s=>s.toLowerCase().replace(/đ/g,'dj').normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+CATALOG.forEach(p=>p.hay=norm([p.t,p.k,p.n,p.comp,p.col.join(' '),p.c.map(c=>TYPES[c]||'').join(' ')].join(' ')));
+const okSize=(p,z)=>{if(!z)return true;const gs=groups(p).filter(([n])=>/Velič/.test(n)).map(x=>x[1]);return gs.every(t=>t.some(s=>/^\d|uni|one/i.test(s)||fits(s,z)))};
+const match=(p,f=F)=>(!f.stage||STAGES[f.stage].f(p))&&(!f.type||p.c.includes(f.type))&&okSize(p,f.size)&&(!f.q||norm(f.q).split(/\s+/).every(w=>p.hay.includes(w.length>4?w.slice(0,-1):w)));
+function card(p,big,right){const sale=p.r>p.p,b=sale?`−${Math.round((1-p.p/p.r)*100)}%`:p.c.includes('novo')?'Novo':'';const leg=p.id===327||p.id===23494;
+ const im=big?`<img src="img/v2/${BIG[p.id][0]}.webp" alt="${BIG[p.id][1]}" loading="lazy">`:p.img.map((x,i)=>`<img src="img/${x}" alt="${i?'':esc(p.t)}" loading="lazy"${i?' class="h"':''}>`).join('');
+ const qs=!big&&!leg&&!p.o.length&&p.sz.length&&p.sz.length<7?`<div class="qs">${bySize(p.sz).map(s=>`<button type="button" data-q="${p.id}" data-s="${esc(s)}" aria-label="${esc(p.t)}, veličina ${esc(s)}">${esc(s)}</button>`).join('')}</div>`:'';
+ return `<article class="pc${big?' big':''}${right?' rt':''}"><div class="pw"><button class="pi" type="button" data-p="${p.id}" aria-label="${esc(p.t)}, ${fmt(p.p)}">${im}</button>${b?`<span class="bd">${b}</span>`:''}${qs}<button class="snap" type="button" data-p="${p.id}" aria-label="Izaberi: ${esc(p.t)}">${plus}</button></div>
+ <div class="pm"><b>${esc(p.t)}</b><span class="p">${sale?`<s>${fmt(p.r)}</s>`:''}${p.id===33856?'od ':''}${fmt(p.p)}</span><small>${esc(p.k)}</small></div>${p.col.length>1?`<div class="dots" role="img" aria-label="Boje: ${esc(p.col.join(', '))}">${p.col.map(c=>`<i style="--c:${SW[c]||'#ccc'}"></i>`).join('')}</div>`:''}</article>`}
+function drawShop(){const plain=!F.stage&&!F.type&&!F.q&&!F.size,L=ORDER.filter(p=>match(p));if(!shown)shown=plain?14:12;
+ $('#grid').innerHTML=L.length?L.slice(0,shown).map(p=>card(p,plain&&BIG[p.id],p.id===36213)).join(''):`<div class="none"><b>Nema komada za ovaj izbor.</b>Probaj drugu fazu ili veličinu${F.q?', ili kraću reč u pretrazi':''}.</div>`;
+ const left=L.length-shown;$('#more').hidden=left<=0;$('#more').textContent=`Prikaži još ${Math.min(left,16)}`;
+ const any=F.stage||F.type||F.q||F.size;$('#res').textContent=`${L.length} ${pl(L.length)}${F.size?` u veličini ${F.size}`:''}`;$('#rst').hidden=!any;$('#qx').hidden=!F.q;
+ const S=[['','Sve'],...Object.entries(STAGES).map(([k,s])=>[k,s.n])],T=Object.entries(TYPES).filter(([k])=>F.type===k||ORDER.some(p=>match(p,{...F,type:k})));
+ $('#fs').innerHTML=S.map(([k,n])=>`<button type="button" data-k="${k}" aria-pressed="${F.stage===k}">${n}</button>`).join('');
+ $('#ft').innerHTML=T.map(([k,n])=>`<button type="button" data-k="${k}" aria-pressed="${F.type===k}">${n}</button>`).join('');
+ const opt=(el,a,v)=>{$(el+' select').innerHTML=a.map(([k,n])=>`<option value="${k}"${k===v?' selected':''}>${n}</option>`).join('');$(el).classList.toggle('on',!!v)};
+ opt('#ms',[['','Faza'],...S.slice(1)],F.stage);opt('#mt',[['','Vrsta'],...T],F.type);opt('#mz',[['',innerWidth<1000?'Veličina':'Sve veličine'],...LSZ.map(s=>[s,innerWidth<1000?s:'Veličina '+s])],F.size)}
+function refilter(ch){Object.assign(F,ch);shown=0;drawShop();const t=$('.bar').getBoundingClientRect().top,h=$('#grid').getBoundingClientRect().top;if(h<t)scrollTo({top:scrollY+h-140,behavior:'instant'})}
+$('#fs').onclick=e=>{const b=e.target.closest('button');if(b){refilter({stage:b.dataset.k});refocus('#fs',`[data-k="${b.dataset.k}"]`)}};
+$('#ft').onclick=e=>{const b=e.target.closest('button');if(b){const k=b.dataset.k,x=$('#ft').scrollLeft;refilter({type:F.type===k?'':k});$('#ft').scrollLeft=x;refocus('#ft',`[data-k="${k}"]`)}};
+$('#ms select').onchange=e=>refilter({stage:e.target.value});$('#mt select').onchange=e=>refilter({type:e.target.value});
+$('#mz select').onchange=e=>{const z=e.target.value;if(z){mySize=z;ls.set('tibba-size',z)}if(z&&LS.includes(mySize)&&!(ti===2&&mySize==='XXL')){lsz=mySize;drawLeg()}refilter({size:z})};
+$('#q').oninput=e=>{F.q=e.target.value.trim();shown=0;drawShop()};$('#qx').onclick=()=>{$('#q').value='';refilter({q:''});$('#q').focus()};
+$('#rst').onclick=()=>{$('#q').value='';refilter({stage:'',type:'',q:'',size:''})};
+$('#more').onclick=()=>{const n=shown;shown+=16;drawShop();$$('#grid .pi')[n]?.focus({preventScroll:true})};
+$('#goSearch').onclick=()=>{$('#prodavnica').scrollIntoView();$('#q').focus({preventScroll:true})};
+drawShop();
+$('#afp').innerHTML=[36213,36210].map(i=>pickRow(i,i===36213?'100% pamuk, preko haljine ili uz farmerke':'100% pamuk, gornji deo i pantalone')).join('');
+$('#gfp').innerHTML=[29397,30299,33513,34882,33856].map(i=>pickRow(i)).join('');
+
+/* ---------- shop hours, Belgrade time, regular schedule ---------- */
+{const o=Object.fromEntries(new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Belgrade',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date()).map(x=>[x.type,x.value]));
+ const W=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],H=[null,[11,19],[11,19],[11,19],[11,19],[11,19],[10,14]],D=['nedelju','ponedeljak','utorak','sredu','četvrtak','petak','subotu'],d=W.indexOf(o.weekday),h=+o.hour+o.minute/60,t=H[d],e=$('#now');
+ if(t&&h>=t[0]&&h<t[1]){e.classList.add('o');e.textContent=`Sada otvoreno, do ${t[1]} h`}else if(t&&h<t[0])e.textContent=`Zatvoreno, otvaramo danas u ${t[0]} h`;else{let n=(d+1)%7;while(!H[n])n=(n+1)%7;e.textContent=`Zatvoreno, otvaramo u ${D[n]} u ${H[n][0]} h`}}
+
+
+document.addEventListener('click',e=>{const go=e.target.closest('[data-go]');if(go){F={stage:'',type:'',q:'',size:''};$('#q').value='';if(STAGES[go.dataset.go])F.stage=go.dataset.go;else F.type=go.dataset.go;shown=0;drawShop();$('#prodavnica').scrollIntoView()}});
+
+/* ---------- checkout (demo flow, nothing is sent) ---------- */
+const co=$('#co');
+const lines=()=>cart.map(c=>`<div class="tt"><span>${c.q} × ${esc(c.n)}${c.v?`<br><small class="fine">${esc(c.v)}</small>`:''}</span><span style="white-space:nowrap">${fmt(c.price*c.q)}</span></div>`).join('');
+function sum(){$('#cS').innerHTML=lines()+bumpHTML()+'<hr style="border:0;border-top:1px solid var(--line);margin:16px 0 10px">'+totals()}
+const view=v=>{$('#cM').hidden=v!=='M';$('#cU').hidden=v!=='U';$('#cD').hidden=v!=='D';$('#back').hidden=v!=='M';co.scrollTop=0};
+function openCo(){if(!cart.length)return;sheet.close();view('M');sum();co.showModal()}
+$('#back').onclick=()=>{co.close();openCart()};$('#dB').onclick=()=>co.close();
+co.addEventListener('cancel',e=>{if(!$('#cU').hidden){e.preventDefault();finish()}});
+let up=null;
+function offer(){const bra=!cart.some(c=>c.id===26422),p=P[bra?26422:35180];up={p,g:groups(p),sel:{},text:bra?'Brushalter bez žica i korpi, od mekanog pamuka i modala. Nose ga trudnice i mame koje doje, a ostaje i posle dojenja.':'Produžena dužina koja nežno prati stomak, mekan pamuk. Uklapa se uz helanke, farmerke i pantalone.'};
+ up.g.forEach(([n,t,c])=>{const m=c?[]:t.filter(x=>fits(x,mySize));if(m.length===1)up.sel[n]=m[0]});drawUp();view('U')}
+function drawUp(){const m=up.g.filter(([n])=>!up.sel[n]);$('#uk').innerHTML=`<img src="${img1(up.p)}" alt=""><div class="t"><div><h3 style="font-size:30px">${esc(up.p.t)}</h3><p style="font-weight:600;font-size:20px;margin-top:6px">${fmt(up.p.p)}</p></div><p>${up.text}</p>${groupHTML(up.sel,up.g,'ug')}</div>`;$('#uY').textContent=m.length?'Izaberi '+m.map(([n])=>ACC(n)).join(' i '):'Da, dodaj u paket za '+fmt(up.p.p)}
+$('#uk').onclick=e=>{const b=e.target.closest('[data-ug]');if(b){const {ug,v}=b.dataset;up.sel[up.g[+ug][0]]=v;drawUp();$$('#uk [data-ug]').find(x=>x.dataset.ug===ug&&x.dataset.v===v)?.focus({preventScroll:true})}};
+$('#uY').onclick=()=>{const m=up.g.findIndex(([n])=>!up.sel[n]);if(m>=0){nudge($(`#uk [data-og="${m}"]`));return}const it=itemOf(up.p,up.g,up.sel,up.p.p);it.v+=' · uz porudžbinu';cart.push(it);finish()};
+$('#uN').onclick=()=>finish();
+function finish(){const f=$('#cf').elements;$('#dT').textContent=`Porudžbina TB-${Math.floor(10000+Math.random()*89999)} je primljena. Paket šaljemo GLS-om, a plaćaš kuriru pri preuzimanju.`+(f.mail.value?` Potvrdu šaljemo na ${f.mail.value}.`:'');
+ $('#dS').innerHTML=`<p style="font-weight:600;margin-bottom:14px">${esc(f.ime.value)}, ${esc(f.adresa.value)}, ${esc((f.pb.value+' '+f.grad.value).trim())}, ${esc(f.tel.value)}</p>`+lines()+totals();cart=[];save();count();view('D')}
+const valid=i=>i.name==='tel'?/^\+?[0-9][0-9 \/()\-]{5,}$/.test(i.value.trim()):!!i.value.trim();
+$('#cf').onsubmit=e=>{e.preventDefault();let bad=null;['ime','tel','adresa','grad'].forEach(n=>{const i=e.target.elements[n],ok=valid(i);i.closest('.fl').classList.toggle('bad',!ok);i.setAttribute('aria-invalid',!ok);if(!ok)bad=bad||i});bad?bad.focus():offer()};
+$('#cf').addEventListener('input',e=>{const l=e.target.closest('.fl.bad');if(l&&valid(e.target)){l.classList.remove('bad');e.target.removeAttribute('aria-invalid')}});
+
+/* ---------- header ---------- */
+const hd=$('header.site'),ann=()=>document.documentElement.style.setProperty('--ann',$('.ann').offsetHeight+'px');ann();
+let iw=innerWidth;addEventListener('resize',()=>{ann();if((iw<1000)!==(innerWidth<1000))drawShop();iw=innerWidth});
+const sol=()=>hd.classList.toggle('solid',scrollY>40);addEventListener('scroll',sol,{passive:true});sol();
+const menu=o=>{hd.classList.toggle('menu',o);$('#burger').setAttribute('aria-expanded',o)};
+$('#burger').onclick=()=>menu(!hd.classList.contains('menu'));$('#nav').onclick=e=>{if(e.target.closest('a'))menu(false)};
+document.addEventListener('keydown',e=>{if(e.key==='Escape')menu(false)});document.addEventListener('click',e=>{if(!hd.contains(e.target))menu(false)});
+count();
+</script></body></html>
